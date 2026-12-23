@@ -1,0 +1,73 @@
+{
+  "475.lean": null,
+  "compiled_seconds": 2322.965,
+  "declarations": 1,
+  "dependencies": {
+    "Graham.Pent.Meter.sweep": [
+      "Classical.choice",
+      "Graham.Pent.Meter.sweep._native.native_decide.ax_1_1",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "elapsed_seconds": 2326.967,
+  "external_evaluation": "Graham.Pent.Meter.sweep._native.native_decide.ax_1_1",
+  "interface": {
+    "Graham.Pent.Meter.sweep": [
+      "Classical.choice",
+      "Graham.Pent.Meter.sweep._native.native_decide.ax_1_1",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "mathlib": null,
+  "mode": "sweep",
+  "modules": {
+    "PentEngine": {
+      "declarations": 0,
+      "seconds": 0.725,
+      "source": "1f786fc811952d90dfdeb02ed5384020286f73cb4e47e06005e2dd5113db75ef"
+    },
+    "PentExterior": {
+      "declarations": 0,
+      "seconds": 0.216,
+      "source": "8373f1924b98a8d926096ccf98afc5a3acae092942aaaf5751c6e6daa2284a6a"
+    },
+    "PentFamily": {
+      "declarations": 0,
+      "seconds": 0.541,
+      "source": "085606e016ba2c170c27bdf1bb1a179a5ef5316ba60d8d961a5cca976591f5a0"
+    },
+    "PentMeter": {
+      "declarations": 0,
+      "seconds": 0.358,
+      "source": "a154618956cb0290d39b7666d5d79d09f9766cb16ab31f2c5418363f6ff338c4"
+    },
+    "PentSieve": {
+      "declarations": 0,
+      "seconds": 0.157,
+      "source": "78193d398e2feb7a117bcc38b5d45da3261f825987e87cd5487770d9cc052882"
+    },
+    "PentSweep": {
+      "declarations": 1,
+      "seconds": 2320.747,
+      "source": "1268fd2ecf34d40d487a36ecd9d5d462352967e35fbef12fa22a69eacfc8e1ad"
+    },
+    "PentTuple": {
+      "declarations": 0,
+      "seconds": 0.221,
+      "source": "8c3c3064250a245e2c5e501a795f6eb117a64a2cce1a66bbdef79ec78398eba6"
+    }
+  },
+  "reused": [
+    "PentTuple",
+    "PentMeter",
+    "PentExterior",
+    "PentSieve",
+    "PentEngine",
+    "PentFamily"
+  ],
+  "reused_count": 6,
+  "source_modules": 7
+}

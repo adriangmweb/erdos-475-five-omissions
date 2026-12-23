@@ -1,0 +1,22 @@
+{
+  "checker": "leanchecker-paranoid",
+  "lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "mode": "kernel",
+  "modules": [
+    "Fin5Checks",
+    "Fin5Through509",
+    "PentGuards",
+    "PentGate",
+    "PentRows",
+    "PentSieveOK",
+    "PentProbe",
+    "PentReject",
+    "PentLeast",
+    "PentMiddle",
+    "PentWords",
+    "PentConditional"
+  ],
+  "native_evaluation_repeated": false,
+  "receipt_sha256": "010e1be6067826a24f8f6f062bb67326bd16a6555db2bc178da1346633a40158",
+  "seconds": 38.001
+}

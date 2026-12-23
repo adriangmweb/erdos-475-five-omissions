@@ -1,0 +1,14 @@
+.cache/
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.olean.*
+*.dylib
+*.so
+*.o
+*.zip
+.DS_Store
+.env
+.env.*

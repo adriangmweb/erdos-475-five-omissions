@@ -1,0 +1,35 @@
+import PentFive
+example {p : ℕ} (h : Graham.Pent.Meter.batch Graham.Pent.Meter.finalCases Graham.Pent.Meter.family Graham.Pent.Meter.types 3694084 0 176 = true) (hp : p.Prime) (A : Finset (ZMod p)) (nz : 0 ∉ A) (card : A.card = p-6) :
+    ∃ l : List (ZMod p), l.Nodup ∧ l.toFinset = A ∧
+      ∀ m ∈ Finset.Icc 1 l.length, ∀ n ∈ Finset.Icc 1 l.length,
+        (l.take m).sum = (l.take n).sum → m = n :=
+  Erdos475.five_of_check h hp A nz card
+
+#print axioms Erdos475.five_of_check
+
+example {p : ℕ} (bound : p ≤ 509 ∨ 22490 ≤ p) (hp : p.Prime) (A : Finset (ZMod p)) (nz : 0 ∉ A) (card : A.card = p-6) :
+    ∃ l : List (ZMod p), l.Nodup ∧ l.toFinset = A ∧
+      ∀ m ∈ Finset.Icc 1 l.length, ∀ n ∈ Finset.Icc 1 l.length,
+        (l.take m).sum = (l.take n).sum → m = n :=
+  Erdos475.five_outer  hp A nz card bound
+
+#print axioms Erdos475.five_outer
+
+example : Graham.Pent.Meter.batch Graham.Pent.Meter.finalCases Graham.Pent.Meter.family Graham.Pent.Meter.types 3694084 0 176 = true := Graham.Pent.Meter.sweep
+#print axioms Graham.Pent.Meter.sweep
+
+example {p : ℕ} (hp : p.Prime) (A : Finset (ZMod p)) (nz : 0 ∉ A) (card : A.card = p-6) :
+    ∃ l : List (ZMod p), l.Nodup ∧ l.toFinset = A ∧
+      ∀ m ∈ Finset.Icc 1 l.length, ∀ n ∈ Finset.Icc 1 l.length,
+        (l.take m).sum = (l.take n).sum → m = n :=
+  Erdos475.five_all  hp A nz card
+
+#print axioms Erdos475.five_all
+
+example {p : ℕ} (hp : p.Prime) (A : Finset (ZMod p)) (nz : 0 ∉ A) (card : A.card + 6 = p) :
+    ∃ l : List (ZMod p), l.Nodup ∧ l.toFinset = A ∧
+      ∀ m ∈ Finset.Icc 1 l.length, ∀ n ∈ Finset.Icc 1 l.length,
+        (l.take m).sum = (l.take n).sum → m = n :=
+  Erdos475.omit_five  hp A nz card
+
+#print axioms Erdos475.omit_five

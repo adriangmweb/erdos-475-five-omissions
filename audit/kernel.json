@@ -1,0 +1,4117 @@
+{
+  "475.lean": "84905500b5bff635e52b80313124cecf98aca4a6279230d35585fd051ec493ad",
+  "compiled_seconds": 3189.711,
+  "declarations": 350,
+  "dependencies": {
+    "Erdos475.effective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos475.five": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos475.five_of_check": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos475.five_outer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos475.six": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos475.through_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Bridge.equivalence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.Admissible.good": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.Aligned.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.Table.complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.accepted_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.aligned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.certify": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.count_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.extendedTable": [],
+    "Graham.Fin5.Wide.extra251": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.finish": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.join": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.ordinaryTable": [],
+    "Graham.Fin5.Wide.part131_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part131_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part131_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part137_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part137_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part137_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part139_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part139_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part139_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part149_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part149_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part151_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part151_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part157_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part157_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part163_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part163_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part167_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part167_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part173_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part179_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part181_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part191_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part193_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part197_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part199_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part293_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part307_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part311_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part313_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part317_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part331_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part337_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part347_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part349_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part353_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part359_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part367_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part367_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part373_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part373_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part379_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part379_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part383_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part383_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part389_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part389_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part397_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part397_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part401_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part401_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part409_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part409_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part419_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part419_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part419_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part421_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part421_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part421_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part431_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part431_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part431_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part433_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part433_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part433_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part439_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part439_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part439_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part443_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part443_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part443_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part449_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part449_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part449_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part457_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part457_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part457_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part461_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part461_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part461_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part461_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part463_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part463_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part463_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part463_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part467_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part467_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part467_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part467_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part479_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part479_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part479_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part479_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part487_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part487_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part487_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part487_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part491_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part491_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part491_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part491_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part499_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part499_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part499_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part499_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part499_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part503_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part503_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part503_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part503_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part503_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part509_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part509_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part509_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part509_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.part509_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.segment251": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.solved_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.special": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_131": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_137": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_139": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_149": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_151": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_157": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_163": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_167": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_173": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_179": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_181": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_191": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_193": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_197": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_199": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_211": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_223": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_227": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_229": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_233": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_239": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_241": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_257": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_263": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_269": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_271": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_277": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_281": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_283": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_293": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_307": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_311": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_313": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_317": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_331": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_337": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_347": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_349": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_353": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_359": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_367": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_373": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_379": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_383": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_389": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_397": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_401": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_409": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_419": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_421": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_431": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_433": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_439": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_443": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_449": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_457": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_461": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_463": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_467": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_479": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_487": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_491": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_499": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_503": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.table_509": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.Wide.tables509": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.all_bands": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.all_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.arranged": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.controls": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Graham.Fin5.covered_101": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_103": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_107": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_109": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_11": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_113": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_127": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_13": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_17": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_19": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_23": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_37": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_41": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_43": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_47": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_53": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_59": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_61": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_67": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_71": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_73": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_79": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_83": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_89": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.covered_97": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.from_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.packed_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.upto127": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.upto31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.upto509": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Fin5.upto53": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Folds.graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Lattice.recurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.blocks_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.both_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.cycle_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.four_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.one_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.quartet_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.split_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.symmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.three_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Mirror.two_merges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Block.tileJoin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Can.shrink": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Chain.narrow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Covers.front": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Covers.reflect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Covers.tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.FiniteCuts.induct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Frame.matchOffers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Frame.wideRev": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.Checked.third": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.Checked.typeAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.Guards.critical_planes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.Guards.divisor_guards": [],
+    "Graham.Pent.Meter.Guards.indispensable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.Guards.rank_drop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.Guards.rescued": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.blade_line": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.blade_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.blade_vanish": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.catalogue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.divisor_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.finalCases_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.middle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.middle_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.no_counterexample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.normal_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.passes_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.sorted_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.trial_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.word541": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Meter.word577": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Raw.hit_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Route.solve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Similar.hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Supply.minus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Supply.plus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Targets.Finish.now": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Targets.goal1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Targets.goal2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Targets.goal3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.Targets.select_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.baseGood": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.classify_triple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.concrete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.cuts1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.cuts2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.cuts3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.expand_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.five_of_sweep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.from_path": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.joined_route": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.lift_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.pair_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.raw_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.raw_hit5": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.raw_hit6": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.raw_hit7": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.ready.all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.ready.pay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.reflected_good": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.rules": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.sample_frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.scale_classified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.scale_triple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.Pent.solves_gate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.all_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.arbitrary_omissions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.ball_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.block_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.box_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.completion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.effective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.finite_ball": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.folded_completion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.four_loose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.large_leaf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.leaf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.lifted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.local_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.near": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_10": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_5": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_6": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_7": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_8": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.omit_9": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.path_of_cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.prefixes_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.reduce_to_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.through_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.unique_bad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Graham.unscale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "elapsed_seconds": 16.366,
+  "external_evaluation": null,
+  "interface": {
+    "Erdos475.five_of_check": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos475.five_outer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "mode": "kernel",
+  "modules": {
+    "Adyacencia": {
+      "declarations": 0,
+      "seconds": 0.288,
+      "source": "c781b944137882074bf5f061220c0f3f63b5db0569649d25b4fbd18bebbb7b0c"
+    },
+    "Areas": {
+      "declarations": 0,
+      "seconds": 4.552,
+      "source": "6bec504d41aee5d0a478b9548b7b3f60f9d1b22bbfa3ebc42f0034ae53c31c8d"
+    },
+    "Asignacion": {
+      "declarations": 0,
+      "seconds": 0.628,
+      "source": "dbdd91cb97f5696028e25c6efd5474faf039d3f7c05fec63dd0d5b14e5cd1def"
+    },
+    "Bloque": {
+      "declarations": 1,
+      "seconds": 0.59,
+      "source": "93450daf577bf00f7ad8433938b3f5789d198cae78be894c0cd3792fb47e6af4"
+    },
+    "Bola": {
+      "declarations": 0,
+      "seconds": 0.507,
+      "source": "849e81b4cb448093fc7db5fa19c03506371d3b069654faa9f528a42ebda46797"
+    },
+    "Bosque": {
+      "declarations": 0,
+      "seconds": 0.306,
+      "source": "f31688dc211c61168ecb8a2f929712324968a8080d02c144eafce31b2f73943a"
+    },
+    "Cajas": {
+      "declarations": 1,
+      "seconds": 0.393,
+      "source": "0ccef8f937195cb49e8e9de6f41bcf0f0bbe69d76ccf0bdf9ac0586c11e80d81"
+    },
+    "Centrado": {
+      "declarations": 0,
+      "seconds": 0.346,
+      "source": "0f0398672aa94ba8f0aa81c34e4906351dda8116ca697c761fe0a31f0e54c7ec"
+    },
+    "Completar": {
+      "declarations": 1,
+      "seconds": 0.468,
+      "source": "0971dc420453af30e2c2dfbcc75d28576975035bb80003177cd6e5aa477ba4fc"
+    },
+    "Contraer": {
+      "declarations": 1,
+      "seconds": 0.308,
+      "source": "2c684f9da79f331cfaf6a0d9b01270621db2dad196d710ba02249ae7e863aaea"
+    },
+    "Cortas": {
+      "declarations": 2,
+      "seconds": 5.309,
+      "source": "169bc56c48114da6bec21e00989b955e17cd603a893c3a2e901884e54af64658"
+    },
+    "Corte": {
+      "declarations": 0,
+      "seconds": 0.457,
+      "source": "de634ce49cdc444abc45af260ad23630f1a3638ed1f0994c0f07d161ce82a7c4"
+    },
+    "Cota": {
+      "declarations": 0,
+      "seconds": 0.431,
+      "source": "ccc1368247231e0451fdbdac1bca192b4903d0d4e23f848504483fbac1339453"
+    },
+    "Cuadrante": {
+      "declarations": 0,
+      "seconds": 0.389,
+      "source": "8b720a92bf84d2c0e2492fc58405c349876e11a87be8bb70dd780810dabf26c3"
+    },
+    "Cuarteto": {
+      "declarations": 2,
+      "seconds": 0.319,
+      "source": "04513307dda4eec298093b21f49fa7d24d366f004f4485ec439a4eff7dc6b1a0"
+    },
+    "Cuatro": {
+      "declarations": 1,
+      "seconds": 0.451,
+      "source": "3eb58aa718c59d957727ccc1efc1ccf85de517831bed2d9533eb45a3fb67aacc"
+    },
+    "CuatroLibres": {
+      "declarations": 1,
+      "seconds": 0.324,
+      "source": "98353a06929c501a1a6da4c096288f4be0bbd764f97754d19b073cd050b342c7"
+    },
+    "Densos": {
+      "declarations": 1,
+      "seconds": 0.391,
+      "source": "fae5e24379e628d7d17591cc4241676a861fd800aef3fddda9c664daf664c3bc"
+    },
+    "Desplazados": {
+      "declarations": 0,
+      "seconds": 0.433,
+      "source": "d03b899ef04668440411803a1bfa86abe1f28e5f5299da07df47adbc647f78ec"
+    },
+    "Desplazar": {
+      "declarations": 0,
+      "seconds": 0.768,
+      "source": "2c246b267d012f4ebc32b622e675899580411aba97aca8b6700b07b0c806b017"
+    },
+    "Diferencias": {
+      "declarations": 0,
+      "seconds": 0.435,
+      "source": "290992ed5fe98840a064dddd82fd95c9fc3059861cd936bdf43dd180c1ab62e4"
+    },
+    "Elevacion": {
+      "declarations": 1,
+      "seconds": 0.767,
+      "source": "49b8c7219d6196e32ae4d0f43503ad94a900d9bf74137480881c9db2ace09277"
+    },
+    "Emparejar": {
+      "declarations": 0,
+      "seconds": 0.395,
+      "source": "1822f801601190691f73344336fa7e8f6c2f71dd6c0846c989cbceb0f1725fd9"
+    },
+    "Enlaces": {
+      "declarations": 0,
+      "seconds": 0.282,
+      "source": "5af8e3bcce85aa11789d50ee0c52dccdebb6e9e853e3df29272df1d408b20f10"
+    },
+    "Enunciado": {
+      "declarations": 0,
+      "seconds": 5.954,
+      "source": "52fd7d9a75a811faa06793766ae307f81eae421e60bd35b4c7b1c9ba09d7d9ff"
+    },
+    "Erdos": {
+      "declarations": 4,
+      "seconds": 0.715,
+      "source": "9d11d9a7dc0b2abe474e6339812482aae49f157be4c34d4c04e42a126f7e19db"
+    },
+    "Escala": {
+      "declarations": 1,
+      "seconds": 0.355,
+      "source": "7f734e3d3dbbb3e75670e07885327a7e7fb39c185d10dcdf290cc93300f6b676"
+    },
+    "Espejo": {
+      "declarations": 0,
+      "seconds": 0.292,
+      "source": "e2be2c802be50015dbf6d60bb76becf263a4bc2a170be0c0e76668abfe5a6192"
+    },
+    "Fin5Align": {
+      "declarations": 1,
+      "seconds": 0.931,
+      "source": "e4322b6de9eb1bb6e018e5b8f88d3da66e138b45bbdd1cd90e10f1e360946694"
+    },
+    "Fin5Bands": {
+      "declarations": 1,
+      "seconds": 0.253,
+      "source": "95bb2574fe68f4eff8e80b070a60866645f38e09bea721fafe1c792b9b17f556"
+    },
+    "Fin5Bank.Fin5B131_00": {
+      "declarations": 1,
+      "seconds": 9.239,
+      "source": "63d4bf03641f1b37a1dedf2a59e230c826ca69d4e40b02e3497dbe56197a8f31"
+    },
+    "Fin5Bank.Fin5B131_01": {
+      "declarations": 1,
+      "seconds": 9.185,
+      "source": "70f61d89caf3456d269d7cb0392a6dfa6b9e7cb1d2e144fd0629872d63f48422"
+    },
+    "Fin5Bank.Fin5B131_02": {
+      "declarations": 1,
+      "seconds": 9.082,
+      "source": "87aa4d8af7a6d0b38c6bd3587cccea67d2420881dfe915051324bced10d458c8"
+    },
+    "Fin5Bank.Fin5B137_00": {
+      "declarations": 1,
+      "seconds": 9.907,
+      "source": "efad046576f4d63b8cc47fe41635b40db83734cea787498ebd956abd94a10f7f"
+    },
+    "Fin5Bank.Fin5B137_01": {
+      "declarations": 1,
+      "seconds": 9.504,
+      "source": "2645fbb0101e1089c9564fbcd634a6348303c0e31f915dacad76ac3465485389"
+    },
+    "Fin5Bank.Fin5B137_02": {
+      "declarations": 1,
+      "seconds": 9.476,
+      "source": "35af2c032baf3d74b94f4fc98c2c677f650f2a41b3e68af11e53d6bcc8bc4630"
+    },
+    "Fin5Bank.Fin5B139_00": {
+      "declarations": 1,
+      "seconds": 9.631,
+      "source": "7f5a93618191cf26a938aabd5fd4f0271e362eedf22ea6610abde113e886302b"
+    },
+    "Fin5Bank.Fin5B139_01": {
+      "declarations": 1,
+      "seconds": 9.658,
+      "source": "808c3e48f089118491e9f697c41a178386ba16e7cb9c8729f2b28ec6944bf767"
+    },
+    "Fin5Bank.Fin5B139_02": {
+      "declarations": 1,
+      "seconds": 9.569,
+      "source": "ff9b157b3aa3c3b9920fda0bd66d4dfa3591fe43796145586a77cfa13e7aebaa"
+    },
+    "Fin5Bank.Fin5B149_00": {
+      "declarations": 1,
+      "seconds": 10.101,
+      "source": "d52788f193a825bb74258d53b5d94d6027a6bf4ee31c8cc5ce561212c6b84070"
+    },
+    "Fin5Bank.Fin5B149_01": {
+      "declarations": 1,
+      "seconds": 10.148,
+      "source": "1fd6b3d4b77a10ceee58cb9d5194c613621c74162ce04f5986b101eaa8492fcc"
+    },
+    "Fin5Bank.Fin5B151_00": {
+      "declarations": 1,
+      "seconds": 10.307,
+      "source": "366a52b25c3345cb8fec4b5ea0bdfa77ff0a99ee91017b22bcaf61a037f15652"
+    },
+    "Fin5Bank.Fin5B151_01": {
+      "declarations": 1,
+      "seconds": 10.343,
+      "source": "9d99cf6563aed3dfd0b1c22280fe8e95ac25bc670609d1ee14608ca09f7ad070"
+    },
+    "Fin5Bank.Fin5B157_00": {
+      "declarations": 1,
+      "seconds": 10.615,
+      "source": "fe1dca83049bd9dc734bde5af9aadb3f7e0c0a824b2fe9fb92b001edbb087f34"
+    },
+    "Fin5Bank.Fin5B157_01": {
+      "declarations": 1,
+      "seconds": 10.713,
+      "source": "28ad586190e27945ac735ffd6857a5b4c9fc50d52e0c67d89fb6b7a71550fbf9"
+    },
+    "Fin5Bank.Fin5B163_00": {
+      "declarations": 1,
+      "seconds": 10.866,
+      "source": "a5a2e84c4f26c4b684acc49b3b7628cbb1d1c074474b93fd16a6366f989a81af"
+    },
+    "Fin5Bank.Fin5B163_01": {
+      "declarations": 1,
+      "seconds": 10.888,
+      "source": "c59c141c950798e0ebc86d5781348a4d5c0a7e27f856d47312f0d33cfc1b489e"
+    },
+    "Fin5Bank.Fin5B167_00": {
+      "declarations": 1,
+      "seconds": 11.035,
+      "source": "3e839447a9c768f80983265b051121806ea2ae4043933f100445319a8f0d73e0"
+    },
+    "Fin5Bank.Fin5B167_01": {
+      "declarations": 1,
+      "seconds": 11.111,
+      "source": "06f65415e4daea888b756befc0fd64aa042435f27fb3267580679280498e5228"
+    },
+    "Fin5Bank.Fin5B173_00": {
+      "declarations": 1,
+      "seconds": 11.209,
+      "source": "da2af48f8efafc6cc26d923a1bac2d5ba1d6525de42e99b6e2acdb1c824f7ec7"
+    },
+    "Fin5Bank.Fin5B179_00": {
+      "declarations": 1,
+      "seconds": 11.404,
+      "source": "88640ea846244adc66bc23b8b0f21ceb5308c591a71633e956634635f62d3475"
+    },
+    "Fin5Bank.Fin5B181_00": {
+      "declarations": 1,
+      "seconds": 11.487,
+      "source": "b54911503bd4d29580d7e656c83a906960f7a66dc5dac8b1f2d26f86d5f7060b"
+    },
+    "Fin5Bank.Fin5B191_00": {
+      "declarations": 1,
+      "seconds": 11.428,
+      "source": "a072200e8268234bd40976dbb1d73e34d2a0dc07c6c870182a9b01cc2a2b70b5"
+    },
+    "Fin5Bank.Fin5B193_00": {
+      "declarations": 1,
+      "seconds": 11.405,
+      "source": "73f63e5628bbb405443122d29babb57a1c05669f7e48a3b4ccd0e716489a5d3e"
+    },
+    "Fin5Bank.Fin5B197_00": {
+      "declarations": 1,
+      "seconds": 11.276,
+      "source": "c8bfb799e5eaac35c1cba4e1c7cb54a13d054903d2c02488a4d39ae9d5183f60"
+    },
+    "Fin5Bank.Fin5B199_00": {
+      "declarations": 1,
+      "seconds": 11.027,
+      "source": "ede70c2ad52d96ed97cbfeef472e53ff2311196a98d541c63ab8c3387016c494"
+    },
+    "Fin5Bank.Fin5B293_00": {
+      "declarations": 1,
+      "seconds": 5.688,
+      "source": "abb9b344c5876f15de222cd80e9678d85621925723be36d18218518b1c94ef2a"
+    },
+    "Fin5Bank.Fin5B307_00": {
+      "declarations": 1,
+      "seconds": 5.397,
+      "source": "c940a100a3a928851852575cb1ca24072e23d1b70b4c6440671a342601544258"
+    },
+    "Fin5Bank.Fin5B311_00": {
+      "declarations": 1,
+      "seconds": 5.329,
+      "source": "9f6a30523ce3dd2a0e3f25a43a095b01ce5c7e75a04465858c9bc3fdb80d6af8"
+    },
+    "Fin5Bank.Fin5B313_00": {
+      "declarations": 1,
+      "seconds": 5.441,
+      "source": "5ca6f561332d6964ea6f5b512a13e10f34200b8ba6bdae86237af05434ae5db5"
+    },
+    "Fin5Bank.Fin5B317_00": {
+      "declarations": 1,
+      "seconds": 5.474,
+      "source": "8a0b262cee6b6992d3d48bb6d5cb4e62a3b28f62c9bd6c271bbd95d4fe5e4479"
+    },
+    "Fin5Bank.Fin5B331_00": {
+      "declarations": 1,
+      "seconds": 5.323,
+      "source": "5ad0b72b4a55cd7ddc359e32ca25f574eaec68475609de396970b75d1aab3b72"
+    },
+    "Fin5Bank.Fin5B337_00": {
+      "declarations": 1,
+      "seconds": 5.294,
+      "source": "abdfc6b29abcf0ea9320f2c6d0db76d30022aed822e085df2ac5646ad9603ae6"
+    },
+    "Fin5Bank.Fin5B347_00": {
+      "declarations": 1,
+      "seconds": 5.169,
+      "source": "524e07878f66684b3f8e61bbb5ad4a8637b5801f6410450253098e618dc5ed73"
+    },
+    "Fin5Bank.Fin5B349_00": {
+      "declarations": 1,
+      "seconds": 5.232,
+      "source": "e7c2cf2b0a18a4a3e90a4ae41c27da134e09aa69dade782530329a7e3c1ef317"
+    },
+    "Fin5Bank.Fin5B353_00": {
+      "declarations": 1,
+      "seconds": 5.188,
+      "source": "8d9a97a91335d78f039b4d8dc2045831c87eae7781cbb90f475e978c3b38453f"
+    },
+    "Fin5Bank.Fin5B359_00": {
+      "declarations": 1,
+      "seconds": 5.185,
+      "source": "c67777e57388a11ad5981445742b6308614fa12dfdf89942ffc8d253789d330a"
+    },
+    "Fin5Bank.Fin5B367_00": {
+      "declarations": 1,
+      "seconds": 5.128,
+      "source": "a1df47926d83de8a093fdb702a6638f82ad716a52ac96b2d45f339012a3eaded"
+    },
+    "Fin5Bank.Fin5B367_01": {
+      "declarations": 1,
+      "seconds": 5.249,
+      "source": "d342d6bd648e859fa34571ba13e69c2379aa37b96793deab8bd2a1f082841edb"
+    },
+    "Fin5Bank.Fin5B373_00": {
+      "declarations": 1,
+      "seconds": 5.168,
+      "source": "f5b18ca170012ef97a1b979aebaee3e48e281b30aed7a72e2b8fc83ace6979e9"
+    },
+    "Fin5Bank.Fin5B373_01": {
+      "declarations": 1,
+      "seconds": 5.283,
+      "source": "30dc0afe58f7bba4b490da8686c7f557c8afb37c8d561478093a88515668d31c"
+    },
+    "Fin5Bank.Fin5B379_00": {
+      "declarations": 1,
+      "seconds": 5.155,
+      "source": "1814aba26cb348e64e1080aaa6f003be2711968ece5457a13abe1f958a2d8b69"
+    },
+    "Fin5Bank.Fin5B379_01": {
+      "declarations": 1,
+      "seconds": 5.245,
+      "source": "8baa3525302ffc78d286f34908835435435eb2cf6dee4f16e6d00c870710aa21"
+    },
+    "Fin5Bank.Fin5B383_00": {
+      "declarations": 1,
+      "seconds": 5.177,
+      "source": "ca5dda5ced6381e27e6d702f8788aab8803dcc05eb5b01db805b0d8b1af7dd80"
+    },
+    "Fin5Bank.Fin5B383_01": {
+      "declarations": 1,
+      "seconds": 5.112,
+      "source": "c9f426fbaea4ce70a71985312fa319535011db76760c188200e99be5d58457d2"
+    },
+    "Fin5Bank.Fin5B389_00": {
+      "declarations": 1,
+      "seconds": 5.055,
+      "source": "7bd6b2724f13aac9e3b09ec06b74956650de7fbd7bec0529f9bbd439eec45dc6"
+    },
+    "Fin5Bank.Fin5B389_01": {
+      "declarations": 1,
+      "seconds": 5.132,
+      "source": "1dc7e1d3c2513a400f0e010418b775b865289c97cc9544c8726f183177ae80f5"
+    },
+    "Fin5Bank.Fin5B397_00": {
+      "declarations": 1,
+      "seconds": 5.065,
+      "source": "f8b4e41094f78542b647aac4767f7cca02af326d550b49c99718945ecabed77a"
+    },
+    "Fin5Bank.Fin5B397_01": {
+      "declarations": 1,
+      "seconds": 5.136,
+      "source": "99a2c5568fd56a0a565356d8da025af07ac65118756fc46ddc1107a6d239cc19"
+    },
+    "Fin5Bank.Fin5B401_00": {
+      "declarations": 1,
+      "seconds": 5.062,
+      "source": "0701ee1dfc758e7df0013bf4419bd9f1dbbcccc933abf86361fcc64f2dd74799"
+    },
+    "Fin5Bank.Fin5B401_01": {
+      "declarations": 1,
+      "seconds": 5.062,
+      "source": "e745561578d0ced591990f01259053ea112777a2c5dfa66cb2a011d042262c05"
+    },
+    "Fin5Bank.Fin5B409_00": {
+      "declarations": 1,
+      "seconds": 5.171,
+      "source": "55e26593a3f3dfebaedf47d87ac3ead52d82342c4216f8be15e27e0f7cea54af"
+    },
+    "Fin5Bank.Fin5B409_01": {
+      "declarations": 1,
+      "seconds": 5.077,
+      "source": "5f48fb83014799e78a9a5b4133198060638248356b7cb74dc0f3e53cfa982f92"
+    },
+    "Fin5Bank.Fin5B419_00": {
+      "declarations": 1,
+      "seconds": 5.099,
+      "source": "8a480d8e9165e9d80756952aca7256aae601045264e9c4bf10e0d391fde3c5e9"
+    },
+    "Fin5Bank.Fin5B419_01": {
+      "declarations": 1,
+      "seconds": 5.091,
+      "source": "7b377edb3158c84f6c99a79926d18995a12aed1f559e3f5381c5ec635aefc665"
+    },
+    "Fin5Bank.Fin5B419_02": {
+      "declarations": 1,
+      "seconds": 5.286,
+      "source": "a449398867c4771644c7b955558492c10af1e6b755ded7ebae036c29c3f39fe1"
+    },
+    "Fin5Bank.Fin5B421_00": {
+      "declarations": 1,
+      "seconds": 5.136,
+      "source": "dce6d938d2ce6462362d70626f854e7148a89f818606b35f457ab12b81f2987e"
+    },
+    "Fin5Bank.Fin5B421_01": {
+      "declarations": 1,
+      "seconds": 5.044,
+      "source": "a16e4aa5b40eb3f42db4be687d1bc4b34206f98ae4c9ace0afd558363d4acce9"
+    },
+    "Fin5Bank.Fin5B421_02": {
+      "declarations": 1,
+      "seconds": 5.123,
+      "source": "add650cc42fae3391e96efe8d667f3a6c2f76c8192d6ad9faabbbedfa0ca9da6"
+    },
+    "Fin5Bank.Fin5B431_00": {
+      "declarations": 1,
+      "seconds": 5.103,
+      "source": "5886643fc059aafc5e1e9d3c480b6ad1ce1ec65e211ca9bb9f293516798201df"
+    },
+    "Fin5Bank.Fin5B431_01": {
+      "declarations": 1,
+      "seconds": 5.072,
+      "source": "1b16c71a75e71f312abacd8b3a81b210f13c20d6830efaada6e3fda917069a47"
+    },
+    "Fin5Bank.Fin5B431_02": {
+      "declarations": 1,
+      "seconds": 5.101,
+      "source": "f1796b56632aeddbe4875e1cf0d932148c586ddc21a79d663e4fccedd29309c2"
+    },
+    "Fin5Bank.Fin5B433_00": {
+      "declarations": 1,
+      "seconds": 5.294,
+      "source": "ddba023f408f2ff2eda0f8d4ba9273495c59c60f2a463a5b48e44d746462b169"
+    },
+    "Fin5Bank.Fin5B433_01": {
+      "declarations": 1,
+      "seconds": 5.116,
+      "source": "75f2d4e2de039fcf0e3caae5005b5854f10d859b897b08561b2033a428fe9782"
+    },
+    "Fin5Bank.Fin5B433_02": {
+      "declarations": 1,
+      "seconds": 5.134,
+      "source": "4995474147ad4ebd48ee3d2b57f28b36dfcf4aadcf493f6ffffa42e0227c7877"
+    },
+    "Fin5Bank.Fin5B439_00": {
+      "declarations": 1,
+      "seconds": 5.019,
+      "source": "33cb5ff9cee571d62dcfcc9204ee0aa5b959aa49013bd8e4a665ed223fcf9d69"
+    },
+    "Fin5Bank.Fin5B439_01": {
+      "declarations": 1,
+      "seconds": 5.049,
+      "source": "4b0a80b2cf383ae0aa1c54abc88665259b7faa78e56fd67a5d6d62b73b98b1a3"
+    },
+    "Fin5Bank.Fin5B439_02": {
+      "declarations": 1,
+      "seconds": 5.069,
+      "source": "550562b683d02a23e61aa38be2fc8c26a58379629fe9c65504bf1b6f57e67c08"
+    },
+    "Fin5Bank.Fin5B443_00": {
+      "declarations": 1,
+      "seconds": 5.042,
+      "source": "b69db373d28b978a00ace8b2ea5efdb3c6faee45e42d57b55a9c79c6f2d4576c"
+    },
+    "Fin5Bank.Fin5B443_01": {
+      "declarations": 1,
+      "seconds": 5.094,
+      "source": "4018c09efdbf32b43653ebebbdc3bc0e393ec6473b6da44b0bfe6173aa9f99b4"
+    },
+    "Fin5Bank.Fin5B443_02": {
+      "declarations": 1,
+      "seconds": 5.101,
+      "source": "97c2ba217ade1bcb092edb3557e4740072dee62f3796622ebee075722835d172"
+    },
+    "Fin5Bank.Fin5B449_00": {
+      "declarations": 1,
+      "seconds": 5.078,
+      "source": "6275a5bfe77e2300e32238fd964e26ed33cb0cfb3098ee9d6ce94edec453c4e7"
+    },
+    "Fin5Bank.Fin5B449_01": {
+      "declarations": 1,
+      "seconds": 5.12,
+      "source": "e65787b9bab55f20742d2947dc5da7bdc85281fc3647fb4fa6d36cc8b67d8d13"
+    },
+    "Fin5Bank.Fin5B449_02": {
+      "declarations": 1,
+      "seconds": 5.181,
+      "source": "c6db6be0022c5cc7b6c974ed1506807ba18489d0627df321c8e4d59eba715ec1"
+    },
+    "Fin5Bank.Fin5B457_00": {
+      "declarations": 1,
+      "seconds": 5.052,
+      "source": "de042ae8ea1aab07a88d78ab1dce4207629f8e8bf78060b0317e3f8a6e3f32f8"
+    },
+    "Fin5Bank.Fin5B457_01": {
+      "declarations": 1,
+      "seconds": 5.125,
+      "source": "a92069f93036a294c39e69ef6b793dd7ea595712072b800ab9dd139b9a7485e6"
+    },
+    "Fin5Bank.Fin5B457_02": {
+      "declarations": 1,
+      "seconds": 5.569,
+      "source": "7e1e5c78599c9aa228f4a1811c7876d95906ebfe15ef491e9308afb7f5f63e22"
+    },
+    "Fin5Bank.Fin5B461_00": {
+      "declarations": 1,
+      "seconds": 5.142,
+      "source": "3b65fd0637255c72c305790da04cf1623dcbe85d1f43ec89081afda0c2c5f381"
+    },
+    "Fin5Bank.Fin5B461_01": {
+      "declarations": 1,
+      "seconds": 5.454,
+      "source": "00e09759c86f7e5dc86a9970b82e487f2320dca84db010fd57826877961d93cf"
+    },
+    "Fin5Bank.Fin5B461_02": {
+      "declarations": 1,
+      "seconds": 5.55,
+      "source": "54f7be81197bc5493a7b7a9a9a8349d38edb6228bf85ee414ce935e87520fcf6"
+    },
+    "Fin5Bank.Fin5B461_03": {
+      "declarations": 1,
+      "seconds": 5.277,
+      "source": "1d0f72643614289eaeb6e7d6ef75cf00850d20d078d879b2750b7a1b2477a314"
+    },
+    "Fin5Bank.Fin5B463_00": {
+      "declarations": 1,
+      "seconds": 5.124,
+      "source": "4f0ea842f39d547844cb7346a026209f073bba24151da9defc7ff835aa0cd590"
+    },
+    "Fin5Bank.Fin5B463_01": {
+      "declarations": 1,
+      "seconds": 5.033,
+      "source": "4935ac596d6151bd80afee0dc04032f5f1fa2f1054b33a6c916020c147e4c988"
+    },
+    "Fin5Bank.Fin5B463_02": {
+      "declarations": 1,
+      "seconds": 5.02,
+      "source": "e5198f5d55c5169a756ea60084a7b788b9b4a866eb25298967f615ae542ebcfa"
+    },
+    "Fin5Bank.Fin5B463_03": {
+      "declarations": 1,
+      "seconds": 5.027,
+      "source": "2233cefc0b1efb3d050516f24280eaa12e8edcda519b0caf984d941bdb866c0a"
+    },
+    "Fin5Bank.Fin5B467_00": {
+      "declarations": 1,
+      "seconds": 5.023,
+      "source": "af59a35b2db115c1421e1eed82f67cffb00031f0acfd3976a829a7b6669b6675"
+    },
+    "Fin5Bank.Fin5B467_01": {
+      "declarations": 1,
+      "seconds": 5.015,
+      "source": "639c318f2f0b0a0bc7e962b3cded72ed95eda5829911a819ed29f691e81d573d"
+    },
+    "Fin5Bank.Fin5B467_02": {
+      "declarations": 1,
+      "seconds": 4.961,
+      "source": "1c7dc178e8c10569642d69b1e57f66a7861e34838ce4e13f7452f25ac6221958"
+    },
+    "Fin5Bank.Fin5B467_03": {
+      "declarations": 1,
+      "seconds": 4.986,
+      "source": "91fd4b902973949a0facd3853bafef038c558aeb239733782f8ddeadee40ef01"
+    },
+    "Fin5Bank.Fin5B479_00": {
+      "declarations": 1,
+      "seconds": 5.053,
+      "source": "b0ffce859aa33b43337439c2821fcecae804b639521010143135bb93a9d56d45"
+    },
+    "Fin5Bank.Fin5B479_01": {
+      "declarations": 1,
+      "seconds": 4.974,
+      "source": "f1cae46d31d63126214d95a45f55d94b794e677c4e8998783767b346c02739af"
+    },
+    "Fin5Bank.Fin5B479_02": {
+      "declarations": 1,
+      "seconds": 4.923,
+      "source": "72ad0a22dc535640b016f67530156c5af427106a7607125bd843ad5c18a9e4fd"
+    },
+    "Fin5Bank.Fin5B479_03": {
+      "declarations": 1,
+      "seconds": 5.105,
+      "source": "909018bfdfecf647593e2eadcad01bffcf92b99f72e9298f96d138678b1bf226"
+    },
+    "Fin5Bank.Fin5B487_00": {
+      "declarations": 1,
+      "seconds": 4.988,
+      "source": "34cc77f71a64e572d1ec6a58a2efe5098f8f805a0093b8538c11cee4a04355e1"
+    },
+    "Fin5Bank.Fin5B487_01": {
+      "declarations": 1,
+      "seconds": 5.061,
+      "source": "85a7ebd121a8bbc16cea03fd4cc7e7ea00b8f57c78bc4ffc3766c47b55c1e915"
+    },
+    "Fin5Bank.Fin5B487_02": {
+      "declarations": 1,
+      "seconds": 4.983,
+      "source": "bcaf9f8371dad7fd39f7e1e9a1d63171b732bfeba11a8c071f56b194146172f8"
+    },
+    "Fin5Bank.Fin5B487_03": {
+      "declarations": 1,
+      "seconds": 4.957,
+      "source": "cb99f8397dd89cf48eb11637caa1419652e1a9b12dc2a877e9dde36a6c90fd99"
+    },
+    "Fin5Bank.Fin5B491_00": {
+      "declarations": 1,
+      "seconds": 4.962,
+      "source": "1c2b533e4a18575db36c501a619b8b762dbdff0b831030e80bf2e1e79dc101be"
+    },
+    "Fin5Bank.Fin5B491_01": {
+      "declarations": 1,
+      "seconds": 4.968,
+      "source": "5aad10720e679d88a9df7ad8f82a14a33b4f01ef2398cc10403d7f70b795b294"
+    },
+    "Fin5Bank.Fin5B491_02": {
+      "declarations": 1,
+      "seconds": 5.008,
+      "source": "9d7897c7619f2d824997b58fa0c8441280e6b4b4aac4beb9c37964d6de03048e"
+    },
+    "Fin5Bank.Fin5B491_03": {
+      "declarations": 1,
+      "seconds": 5.029,
+      "source": "1dc868fc3b7a6f7d5059e9bee01598d73443943d56d4896bf0c935b0a87ca6e3"
+    },
+    "Fin5Bank.Fin5B499_00": {
+      "declarations": 1,
+      "seconds": 4.938,
+      "source": "c8cdf1f57a839de5673079526549ed7b9ad57f8dbc2776e1d0ce1a8e061f6a13"
+    },
+    "Fin5Bank.Fin5B499_01": {
+      "declarations": 1,
+      "seconds": 5.055,
+      "source": "0dbba3fc29bf8482d22f340a9cb988e602264837b56346ecedc2acf434ba9b49"
+    },
+    "Fin5Bank.Fin5B499_02": {
+      "declarations": 1,
+      "seconds": 4.997,
+      "source": "11c70e98da279d7fbb48b127de5623bc1867a5e647b3951c1c3e9b2c08acff99"
+    },
+    "Fin5Bank.Fin5B499_03": {
+      "declarations": 1,
+      "seconds": 4.951,
+      "source": "8780f33b05d8ba6f79a65833055a3bf5683fa2d839656c27b146ceadbf2f2375"
+    },
+    "Fin5Bank.Fin5B499_04": {
+      "declarations": 1,
+      "seconds": 5.036,
+      "source": "1d6c4ae192157c4b5dcb2d58e51f4c839431df08e13e9305f283e5d44b810509"
+    },
+    "Fin5Bank.Fin5B503_00": {
+      "declarations": 1,
+      "seconds": 4.965,
+      "source": "ce18e47ff8f59fd6affb460ea9b7e0826e420d4ec643767bebb09fb9877a7a61"
+    },
+    "Fin5Bank.Fin5B503_01": {
+      "declarations": 1,
+      "seconds": 5.109,
+      "source": "280ccf21e344fc7565770cf76d51befbfa9dee79a992915ee9432e6319034995"
+    },
+    "Fin5Bank.Fin5B503_02": {
+      "declarations": 1,
+      "seconds": 5.062,
+      "source": "435896a8b627b7a7741453416d7e0ec4eddb2238a3bac5329309f326cc4010dc"
+    },
+    "Fin5Bank.Fin5B503_03": {
+      "declarations": 1,
+      "seconds": 5.007,
+      "source": "8c71aef965050b5870d53ced693169363b7b1ba65b40714d0d3d945f815eee63"
+    },
+    "Fin5Bank.Fin5B503_04": {
+      "declarations": 1,
+      "seconds": 4.998,
+      "source": "2499369c6837c52bc4c6075559903cb023eb8571a401e0702c1755bbaa509f1e"
+    },
+    "Fin5Bank.Fin5B509_00": {
+      "declarations": 1,
+      "seconds": 4.988,
+      "source": "c85e3add74ae49da8a6bc855bca6af4867b5e85dc47680f886c6666bb6f47b7c"
+    },
+    "Fin5Bank.Fin5B509_01": {
+      "declarations": 1,
+      "seconds": 4.993,
+      "source": "42645c35c9b86aa9f09972219e3fd4b4fea9c495d3a83861770fdea729bf9124"
+    },
+    "Fin5Bank.Fin5B509_02": {
+      "declarations": 1,
+      "seconds": 5.1,
+      "source": "ffaaab3fa67930a85dcffa8cdfd3cb4c752fc6efc906335dc002ec44b2cf0ca9"
+    },
+    "Fin5Bank.Fin5B509_03": {
+      "declarations": 1,
+      "seconds": 4.927,
+      "source": "31e3a8bbd2f8130053a94ec0b781620ec6084318b5b139b97565dfb54b4b6558"
+    },
+    "Fin5Bank.Fin5B509_04": {
+      "declarations": 1,
+      "seconds": 4.905,
+      "source": "dd424a92d2d816e9a5f64d79f93bbaaa525b8cc9a97be2cedf6376e02c6082d6"
+    },
+    "Fin5Bank.Fin5T131": {
+      "declarations": 1,
+      "seconds": 7.265,
+      "source": "fe43199d2467ccc2fe52cac5f844076dcc93bdc08efb02f5ce9d86a6affb1c41"
+    },
+    "Fin5Bank.Fin5T137": {
+      "declarations": 1,
+      "seconds": 6.663,
+      "source": "e10fca7fabb0cdc445dbb2b9bd7a7ce34316e92f6cc3c3bcfd903c2e9719bfb4"
+    },
+    "Fin5Bank.Fin5T139": {
+      "declarations": 1,
+      "seconds": 5.788,
+      "source": "f329d49592e513284031c4132b4eee986679fd1f4c8b693708ba2ff9dd8c0b1f"
+    },
+    "Fin5Bank.Fin5T149": {
+      "declarations": 1,
+      "seconds": 9.42,
+      "source": "e94c19e641dc349518a2d6480c5851a07dd5252bca1f3be0edb6a205082aadce"
+    },
+    "Fin5Bank.Fin5T151": {
+      "declarations": 1,
+      "seconds": 9.268,
+      "source": "0a14ac22c90003591947a7c8a1d1218e323dff650600ba78205e3137628e892a"
+    },
+    "Fin5Bank.Fin5T157": {
+      "declarations": 1,
+      "seconds": 7.011,
+      "source": "897401e65a7566d77dfb7d1813b7f7343072ffb53379648dd089d5f14ab9adb4"
+    },
+    "Fin5Bank.Fin5T163": {
+      "declarations": 1,
+      "seconds": 2.634,
+      "source": "977e6e4a0b56eb17bb391ae43bdb465983c6c088b2001efe0a59495cc2d5e615"
+    },
+    "Fin5Bank.Fin5T167": {
+      "declarations": 1,
+      "seconds": 1.296,
+      "source": "8af90749a608b8c0f660d6371f34c22bf60d9c1e83ce0d15c4a7b6256529ab2f"
+    },
+    "Fin5Bank.Fin5T173": {
+      "declarations": 1,
+      "seconds": 9.361,
+      "source": "b66b2a55a65435b0b6be6ab4f835a9a66760b1ef10ec87fafe71567321144d59"
+    },
+    "Fin5Bank.Fin5T179": {
+      "declarations": 1,
+      "seconds": 6.477,
+      "source": "4ce96544c1b9a74030c98f42e5f5dae6f70374688a14e8797a3ff6bd55d1ce6c"
+    },
+    "Fin5Bank.Fin5T181": {
+      "declarations": 1,
+      "seconds": 5.828,
+      "source": "3243b8c8094fbc17a60491b290ad7fb71a4d667a4ed35f95cc464a1e1ac4ffea"
+    },
+    "Fin5Bank.Fin5T191": {
+      "declarations": 1,
+      "seconds": 1.932,
+      "source": "d29a9b18e5f15c9a353dff8329b81aab2b8529230d4e01a796a67df6ee85e5c7"
+    },
+    "Fin5Bank.Fin5T193": {
+      "declarations": 1,
+      "seconds": 2.07,
+      "source": "f0c9bd7495130891259d181c2156dfbae348c061628b30506af8ffc18d5163c2"
+    },
+    "Fin5Bank.Fin5T197": {
+      "declarations": 1,
+      "seconds": 1.187,
+      "source": "2bed7105c230067ebe31ce442e2deffa9cd947067efd18e050d6d70b5950e95e"
+    },
+    "Fin5Bank.Fin5T199": {
+      "declarations": 1,
+      "seconds": 0.434,
+      "source": "a07d2fa95b1417f94ea147739dc7d27c8852b4718b839176290243a776a21043"
+    },
+    "Fin5Bank.Fin5T211": {
+      "declarations": 1,
+      "seconds": 9.193,
+      "source": "466d838b50d960eb87405142f78530644a1052f4d134f5b0e1325f4f3f79b6e5"
+    },
+    "Fin5Bank.Fin5T223": {
+      "declarations": 1,
+      "seconds": 7.695,
+      "source": "9ae8ef4575076772fb0c847fe5433d960f6cb631885d1fadef8ea95b5385ace3"
+    },
+    "Fin5Bank.Fin5T227": {
+      "declarations": 1,
+      "seconds": 7.015,
+      "source": "c3db007b0359f091d090c6bfe853371ce083124ac91f81703646302237166d19"
+    },
+    "Fin5Bank.Fin5T229": {
+      "declarations": 1,
+      "seconds": 6.985,
+      "source": "11c822a987d5fa9aa52a88a0cd864a51744ad022a87ac4ab31f55a6e54fae78d"
+    },
+    "Fin5Bank.Fin5T233": {
+      "declarations": 1,
+      "seconds": 6.814,
+      "source": "fdeda29c60172b7e51eb29f81b619463422106028a59ca12d787a139bb5bd233"
+    },
+    "Fin5Bank.Fin5T239": {
+      "declarations": 1,
+      "seconds": 6.121,
+      "source": "b48f2b356b4473c794186773013bb81cf115ff33c60a1e45c3c3a1ea6faefa68"
+    },
+    "Fin5Bank.Fin5T241": {
+      "declarations": 1,
+      "seconds": 5.989,
+      "source": "e32dd3022f71f1e47eb014dd2f8c0cc18ffab69d4a9d1bcaf8f3f3b2c1219d2b"
+    },
+    "Fin5Bank.Fin5T257": {
+      "declarations": 1,
+      "seconds": 5.734,
+      "source": "15e05e6f2a962394e8c5db068093c85a75c694f778dcc118e05983d879e99ffb"
+    },
+    "Fin5Bank.Fin5T263": {
+      "declarations": 1,
+      "seconds": 5.825,
+      "source": "362bdcffd660998cd7785b26a4fed1e8400e109641a062a28a6ff225563ca3ba"
+    },
+    "Fin5Bank.Fin5T269": {
+      "declarations": 1,
+      "seconds": 5.596,
+      "source": "0b0ca96424cfb6b2f1cb67fa4ff1ea3995f198f0603ee7f84eed4800bda47bb4"
+    },
+    "Fin5Bank.Fin5T271": {
+      "declarations": 1,
+      "seconds": 5.443,
+      "source": "aa4c7d28529aaa3cb43752d8c77271727957350181bcd58cfce87f5623636557"
+    },
+    "Fin5Bank.Fin5T277": {
+      "declarations": 1,
+      "seconds": 5.537,
+      "source": "5fd9be924cc3bd1b2aea4e3b7623e36a7b5f39a399966ccfb0d58e9f71a4fb15"
+    },
+    "Fin5Bank.Fin5T281": {
+      "declarations": 1,
+      "seconds": 5.734,
+      "source": "30d5368010deabe792b1f4a3a9b7391a84b16d20e5c72cf2e7b8bc1a75aeb444"
+    },
+    "Fin5Bank.Fin5T283": {
+      "declarations": 1,
+      "seconds": 5.781,
+      "source": "302f461bec13350e688984783e0e9b9e72cde329791727be1c32020f3bf7e604"
+    },
+    "Fin5Bank.Fin5T293": {
+      "declarations": 1,
+      "seconds": 0.695,
+      "source": "86cc1cf1fdad4d3f488edec713173d69d4453b97afaddca4261bc3a7763853f7"
+    },
+    "Fin5Bank.Fin5T307": {
+      "declarations": 1,
+      "seconds": 1.403,
+      "source": "30a2731d92201fcd9c25839255c7c80ca985ba09ef09a4c05b118bc03d9cc84a"
+    },
+    "Fin5Bank.Fin5T311": {
+      "declarations": 1,
+      "seconds": 1.598,
+      "source": "fba076eba2d5e68f8c2485f5e03f658f7ad7b7b8e4e28a24b96a69cec12780cb"
+    },
+    "Fin5Bank.Fin5T313": {
+      "declarations": 1,
+      "seconds": 1.712,
+      "source": "d21468050d066509b9ca36cfbed63c9faa55228b292f532ef21e336be72c98f0"
+    },
+    "Fin5Bank.Fin5T317": {
+      "declarations": 1,
+      "seconds": 1.888,
+      "source": "9b597cff8a8d6737721011bdfd38309f0b4413c57b85f8ae5eabbc7a30b102b8"
+    },
+    "Fin5Bank.Fin5T331": {
+      "declarations": 1,
+      "seconds": 2.841,
+      "source": "df2c4c6d3144134d45ce89db6cfcb5268528ccdc7ae97aebacebf9564401cf11"
+    },
+    "Fin5Bank.Fin5T337": {
+      "declarations": 1,
+      "seconds": 3.148,
+      "source": "0550b41c1a5b37ea104b62747c2efdaf43471f3e764c777b10af31a4568682ba"
+    },
+    "Fin5Bank.Fin5T347": {
+      "declarations": 1,
+      "seconds": 3.69,
+      "source": "dd2f7f97a085c73c2b4663f374ac2854043c163cda5ca0e457b42debaa667409"
+    },
+    "Fin5Bank.Fin5T349": {
+      "declarations": 1,
+      "seconds": 3.921,
+      "source": "a44dd18a865f3b70fe62fcda48ea239458215bb5619999643e01eac6f06f42ab"
+    },
+    "Fin5Bank.Fin5T353": {
+      "declarations": 1,
+      "seconds": 4.146,
+      "source": "78540b0e823ca4d9d949816c3390c5599b41f56337041c00e2f14df5e2c99a4a"
+    },
+    "Fin5Bank.Fin5T359": {
+      "declarations": 1,
+      "seconds": 4.569,
+      "source": "24433cb4297eeb7d5a18bd97db9c1a815b13dcef4e923751ba72377b6b8370ca"
+    },
+    "Fin5Bank.Fin5T367": {
+      "declarations": 1,
+      "seconds": 0.308,
+      "source": "4d955b28ca84fdc30de8ca6f5a7ece7567f7d193442e3357d2b5880a8685378a"
+    },
+    "Fin5Bank.Fin5T373": {
+      "declarations": 1,
+      "seconds": 0.835,
+      "source": "ef667d53729a34a2b1069877812d1895070c68d0bfca17d5ea5a438848e79d09"
+    },
+    "Fin5Bank.Fin5T379": {
+      "declarations": 1,
+      "seconds": 1.331,
+      "source": "f84efc91ff7ca042b4822b4c16254d2e35672fcefc9916b8f16a2d9700071a92"
+    },
+    "Fin5Bank.Fin5T383": {
+      "declarations": 1,
+      "seconds": 1.674,
+      "source": "669b3803e3709d60f7d1e0d499cd7942985b97f3cf62f44536cdb70747264b3d"
+    },
+    "Fin5Bank.Fin5T389": {
+      "declarations": 1,
+      "seconds": 2.182,
+      "source": "1005df586cbe6729cc01e0d675e826653f98d51086289012e3e2fe7e4fc272b4"
+    },
+    "Fin5Bank.Fin5T397": {
+      "declarations": 1,
+      "seconds": 2.943,
+      "source": "1ba2199569f45b39da4cf68c4c73ab3dab489edb2f8140dbba7deb17e749fb78"
+    },
+    "Fin5Bank.Fin5T401": {
+      "declarations": 1,
+      "seconds": 3.339,
+      "source": "ce3cd02b9505732fba5b3df87d4b6d1f07cb4c9fa7604c5e9895f231ea313f66"
+    },
+    "Fin5Bank.Fin5T409": {
+      "declarations": 1,
+      "seconds": 4.097,
+      "source": "81ec96063918a88cf0748acd304cfd418552e9fa36e78cf44bdc56d50d439b9c"
+    },
+    "Fin5Bank.Fin5T419": {
+      "declarations": 1,
+      "seconds": 0.331,
+      "source": "56a88de6f2948c5f2b409817938415980392e1ebe70a262ef1443ac273df2401"
+    },
+    "Fin5Bank.Fin5T421": {
+      "declarations": 1,
+      "seconds": 0.563,
+      "source": "e4bf0c3ecf2d5bd36adc67552ca54f4fbee8f6bca8132ef7cec5e9ad77c67bc8"
+    },
+    "Fin5Bank.Fin5T431": {
+      "declarations": 1,
+      "seconds": 1.71,
+      "source": "01306f8870f91cf1bca371ed4f4aebd0a36adfff1894239ed36819345a854c17"
+    },
+    "Fin5Bank.Fin5T433": {
+      "declarations": 1,
+      "seconds": 1.791,
+      "source": "0cbdcf5b3501f30bf05f32974039ce820f85ba4c9754f4b85346c3d7c6dad388"
+    },
+    "Fin5Bank.Fin5T439": {
+      "declarations": 1,
+      "seconds": 2.545,
+      "source": "a5a3e1a06f28424ddebbb8038d96f41f2c75bf5d8bb3041fecddd2cb1884fa53"
+    },
+    "Fin5Bank.Fin5T443": {
+      "declarations": 1,
+      "seconds": 2.965,
+      "source": "569e9fc8d368ee730855ed1ee2f388a032ae29d50fad8bbf31e30899332556c3"
+    },
+    "Fin5Bank.Fin5T449": {
+      "declarations": 1,
+      "seconds": 3.821,
+      "source": "93e0285c64b401215478dd09ec9a25f6db53f4094b89f147d5416a8c732e8afe"
+    },
+    "Fin5Bank.Fin5T457": {
+      "declarations": 1,
+      "seconds": 5.308,
+      "source": "493d1089a48bd1adc0089ee81a63effce318ecab14b8d3bf8fa018ff3f61777f"
+    },
+    "Fin5Bank.Fin5T461": {
+      "declarations": 1,
+      "seconds": 0.409,
+      "source": "63525f8755f4b226d1d48d6e84592562676bfac952af29e5c3edfd2ce7b3c175"
+    },
+    "Fin5Bank.Fin5T463": {
+      "declarations": 1,
+      "seconds": 0.662,
+      "source": "50613e9296cc45a1a634270f32ef24c0fc200f7168bdbb346427948ac4171067"
+    },
+    "Fin5Bank.Fin5T467": {
+      "declarations": 1,
+      "seconds": 1.147,
+      "source": "48edd111aa7c2eb423ce5b16eb6402a776fdb7fba38044bb4766e91bc6338bae"
+    },
+    "Fin5Bank.Fin5T479": {
+      "declarations": 1,
+      "seconds": 2.699,
+      "source": "5bb29bac7149541721178cb1a427b665ec85854371f665b494ad8c24a8faf6a5"
+    },
+    "Fin5Bank.Fin5T487": {
+      "declarations": 1,
+      "seconds": 3.855,
+      "source": "81ecf7393909f1e829c4b406db8c437538a8bf7cf15beb6c77d4408d75b25579"
+    },
+    "Fin5Bank.Fin5T491": {
+      "declarations": 1,
+      "seconds": 4.387,
+      "source": "b50018df245ad4316cc1ff923782d24c531e86787db4b7a4eabb2740f65a07e6"
+    },
+    "Fin5Bank.Fin5T499": {
+      "declarations": 1,
+      "seconds": 0.788,
+      "source": "a0767e38223bb05c4918a715cc0ee994712249b09998b789d58ff3d0d6008653"
+    },
+    "Fin5Bank.Fin5T503": {
+      "declarations": 1,
+      "seconds": 1.438,
+      "source": "eede997be89c0e662a847983b24185ffe3583791807499e99467984475d238b5"
+    },
+    "Fin5Bank.Fin5T509": {
+      "declarations": 1,
+      "seconds": 2.33,
+      "source": "ee75def4f4bc6e2a50b9e6e3c589685b5387fa754b07163b6804b5568ce87901"
+    },
+    "Fin5Book": {
+      "declarations": 2,
+      "seconds": 0.23,
+      "source": "37ab7599d3d24108ab6c683eb6cb911c3d26002ca08abb9618acee53f1757a40"
+    },
+    "Fin5Bridge": {
+      "declarations": 1,
+      "seconds": 1.087,
+      "source": "59bea91e11ade6a0212a18a6a72e0319c00878907e623197a051b83e9fba625d"
+    },
+    "Fin5Checks": {
+      "declarations": 1,
+      "seconds": 0.232,
+      "source": "86d7d5e5da87621a54ec0257e1c1b7a006793f509e1e1cb561f574db2ef4441c"
+    },
+    "Fin5Count": {
+      "declarations": 1,
+      "seconds": 6.773,
+      "source": "c969e4aff706ebd1757d1342d66bd0a416265469537ddf5511e0f26ecb7d71d8"
+    },
+    "Fin5Coverage": {
+      "declarations": 1,
+      "seconds": 0.735,
+      "source": "f179b645442e81565b6ee5a0cf8bb4f7a3cc323b7e8614e1e1025536fa781fd0"
+    },
+    "Fin5Data251": {
+      "declarations": 2,
+      "seconds": 7.057,
+      "source": "cef767dbf49bcf5699c72189bfda41780c7093f0cb2e341d808f28603b4dd87d"
+    },
+    "Fin5Digits": {
+      "declarations": 0,
+      "seconds": 0.435,
+      "source": "d2aa34de62823b26ad1f14068ed0e4f891e083a67d96943552394752bc438875"
+    },
+    "Fin5Elementary": {
+      "declarations": 1,
+      "seconds": 0.969,
+      "source": "d63d0c9d88e79ead92ae02c84eefbfe1d61a45f66327aa668524aad52944bdd3"
+    },
+    "Fin5Gate": {
+      "declarations": 0,
+      "seconds": 0.29,
+      "source": "cec2e0ef3be8c91f83ee88a1a03abd8f662b2be696551f678a4005506effc3f7"
+    },
+    "Fin5GateSound": {
+      "declarations": 0,
+      "seconds": 1.32,
+      "source": "f57582235dd1d285f98392b7a49bd78b788d42ddd46528b86ae05c5719819be2"
+    },
+    "Fin5Grid": {
+      "declarations": 1,
+      "seconds": 0.306,
+      "source": "365b302f6e7841a8e253abfcaa2d9c3c40f47af27a8c43f6caf4755a83c9c38c"
+    },
+    "Fin5Images": {
+      "declarations": 1,
+      "seconds": 0.854,
+      "source": "8e1f64f322265cffc3ffec6f88e085d0d5fa4e80f1754aaae52ca8f9ade10649"
+    },
+    "Fin5Lanes": {
+      "declarations": 0,
+      "seconds": 0.41,
+      "source": "6fe893acc871d1f344d8c9d676bc53b7e545b9513eb123db104899939d29283d"
+    },
+    "Fin5Orbit": {
+      "declarations": 1,
+      "seconds": 0.356,
+      "source": "3fc4eea8f96fd4234c8a27a931325ba48acb153dd3f4bdbdbd97e3bec69aa02e"
+    },
+    "Fin5P101": {
+      "declarations": 1,
+      "seconds": 57.261,
+      "source": "fc55876af277d1426f01cf1c9dd38c7b73e906a04bec69cad9826aa57910ba13"
+    },
+    "Fin5P103": {
+      "declarations": 1,
+      "seconds": 62.263,
+      "source": "0645078f9fd5490e673eb27192fbc9ec7a1966c76bcbd7a7645a1096829aa407"
+    },
+    "Fin5P107": {
+      "declarations": 1,
+      "seconds": 73.288,
+      "source": "444fd8eff1f80c109dcfc8a3db482448ded7882cb4a2bee5a34d130a59f31d3b"
+    },
+    "Fin5P109": {
+      "declarations": 1,
+      "seconds": 73.596,
+      "source": "2644681d9c62c46be9eb1d6e271eb71642b61ad7e7e0ce3e393648eb16d3f101"
+    },
+    "Fin5P11": {
+      "declarations": 1,
+      "seconds": 0.24,
+      "source": "1707314bb7d024e30072945cc9265df51678da7fd5d89205c670b38d62dead30"
+    },
+    "Fin5P113": {
+      "declarations": 1,
+      "seconds": 86.634,
+      "source": "44fea612e70ca89d204ba568001e76345fe60c35ecc0eee26098166011353522"
+    },
+    "Fin5P127": {
+      "declarations": 1,
+      "seconds": 132.858,
+      "source": "d3e66f8b79142355454eeeb7794fa6295f34ec75f5b8035e3a98298b19260400"
+    },
+    "Fin5P13": {
+      "declarations": 1,
+      "seconds": 0.236,
+      "source": "7b82e1a8d800dbf25d138a6647e924d203a56a504f0fc8d5af8a513add1cb134"
+    },
+    "Fin5P17": {
+      "declarations": 1,
+      "seconds": 0.274,
+      "source": "2cd6c342b2617b618238ecddbe866d27ff156d76d6db4aee5283c77f0f3f5250"
+    },
+    "Fin5P19": {
+      "declarations": 1,
+      "seconds": 0.312,
+      "source": "69060d31370fcf2e26353c549b58fe02570c1d631d65a5630425bcc259c5fc17"
+    },
+    "Fin5P23": {
+      "declarations": 1,
+      "seconds": 0.426,
+      "source": "34526dc3216f2ce3e9e66da2bc1b39b69c96848f4fda3c03784897f48a9fd9ae"
+    },
+    "Fin5P29": {
+      "declarations": 1,
+      "seconds": 0.793,
+      "source": "7dbcd6f599569b71e5f43afebb5d5c5e719a8dab799b8f3c7713dfc9e76b5c91"
+    },
+    "Fin5P31": {
+      "declarations": 1,
+      "seconds": 0.958,
+      "source": "299dc455a294d16050e810445c8e41058a8a79bbe756ed5af009bcabc66619b9"
+    },
+    "Fin5P37": {
+      "declarations": 1,
+      "seconds": 1.635,
+      "source": "ba28f43590d6f1200f6e8f71458c142e5d180854a1df896d40019a72479a24a7"
+    },
+    "Fin5P41": {
+      "declarations": 1,
+      "seconds": 2.291,
+      "source": "5e0eadd121fc83d7626a5406bef2fcf7ec54aed6c9507644d1e7ab6b0a913d25"
+    },
+    "Fin5P43": {
+      "declarations": 1,
+      "seconds": 2.742,
+      "source": "2e82c5b15b5b16fb22618ba1e6b1f8d1661624b1ea405c066788a7af908a0f7d"
+    },
+    "Fin5P47": {
+      "declarations": 1,
+      "seconds": 3.577,
+      "source": "7fc749542b6a73927da2a3ed8294a3ccd5919e0590579c43ff70564bdc107f64"
+    },
+    "Fin5P53": {
+      "declarations": 1,
+      "seconds": 5.506,
+      "source": "01718b0968149a90037881eed242712854c6c061489b4b17146568b1024be074"
+    },
+    "Fin5P59": {
+      "declarations": 1,
+      "seconds": 8.195,
+      "source": "fb34b2bd5733a148b460169b9d78f9605d8afc9a6622c9902a86401e4ba82096"
+    },
+    "Fin5P61": {
+      "declarations": 1,
+      "seconds": 9.586,
+      "source": "35fc3a5b489edbd946ee89873d2848e0a2691e74c1af8fd0ac17a9f11574d5d9"
+    },
+    "Fin5P67": {
+      "declarations": 1,
+      "seconds": 13.831,
+      "source": "9b1f32d29f87d9aa8161aff0a6d7a77b2b8b21b38eb6997ff0e450152c4701ac"
+    },
+    "Fin5P71": {
+      "declarations": 1,
+      "seconds": 16.387,
+      "source": "03a25132fcdf30b13a8d33ada1d2cab572d9f77fd18ce26e5a02b6891677b0af"
+    },
+    "Fin5P73": {
+      "declarations": 1,
+      "seconds": 18.508,
+      "source": "e4cc9eebc5f15ec3f54aca7a6b1527c5a47b37a8043ea421579fa5b79ec6326e"
+    },
+    "Fin5P79": {
+      "declarations": 1,
+      "seconds": 24.881,
+      "source": "b7b5766b5ba54934e73fd366451d4f65d6972dd65763734177752cdf882553cc"
+    },
+    "Fin5P83": {
+      "declarations": 1,
+      "seconds": 28.293,
+      "source": "05a022d0066f7ad5bd3621a61f2b0b6a61c3e925eea67982266b649b4cfab4d2"
+    },
+    "Fin5P89": {
+      "declarations": 1,
+      "seconds": 36.361,
+      "source": "aee565807a1f4c72c45c08e4c99c303924ccfd12b4df5dd8c39cca6452a3ed46"
+    },
+    "Fin5P97": {
+      "declarations": 1,
+      "seconds": 49.271,
+      "source": "8fed463bb95fb2cbe1f12c5f97f8d36843bde7fd10b6341bf5423ad0fa6d73c8"
+    },
+    "Fin5Packed": {
+      "declarations": 1,
+      "seconds": 0.358,
+      "source": "e5cfe07a41071d805365004fe5fcfa2132badadc84a41a0a8b85fa9e1480d9a5"
+    },
+    "Fin5Residual": {
+      "declarations": 0,
+      "seconds": 0.341,
+      "source": "f62c888d3e06691e37b6fa12a8b075ce05ad806b0fb1b69c498ec43e6ec24d79"
+    },
+    "Fin5Rows": {
+      "declarations": 1,
+      "seconds": 0.526,
+      "source": "ea59494efd73017a3836f0b0e33016379acd6da8df07177466e36c1affa4df5a"
+    },
+    "Fin5Score": {
+      "declarations": 0,
+      "seconds": 0.395,
+      "source": "0aab7e175db65aeab7960bbeff9d976605341fded113c1c49fe047ea32e5551a"
+    },
+    "Fin5Segment": {
+      "declarations": 3,
+      "seconds": 0.356,
+      "source": "7b4143236b32d3c8d901258e768811da672d38883f3a1626e0584c712eed92a0"
+    },
+    "Fin5Small": {
+      "declarations": 1,
+      "seconds": 0.263,
+      "source": "4fbf85a77ea40661ab8859a7cfb7e019f7e5f17ea8052c6c0af12ae5acd4d3ae"
+    },
+    "Fin5Sound": {
+      "declarations": 1,
+      "seconds": 0.256,
+      "source": "d6bf1480171b792c3cdbfff68e4c62f3e67b37b35a9216a93cdb3bffe176a8e9"
+    },
+    "Fin5Strict": {
+      "declarations": 0,
+      "seconds": 0.285,
+      "source": "5d8d2e7ae69f2cdf295d25e81aced794d9e3ca865b389fd7bcb37c00d2d8490d"
+    },
+    "Fin5TableSound": {
+      "declarations": 1,
+      "seconds": 0.727,
+      "source": "653a409f2fb4a7302de6b8a3109640a6e7be57bf9c9848b9e89dc47a2308340a"
+    },
+    "Fin5Tables509": {
+      "declarations": 1,
+      "seconds": 1.163,
+      "source": "00afa389b15827894b9a1ae27fb81ce3fdb95c15ca2b857edd6ecb4f81b210ba"
+    },
+    "Fin5Through127": {
+      "declarations": 1,
+      "seconds": 0.359,
+      "source": "5143aecafe90dede5a6c1fcdc3793bbb3c7f78912dadb051f7677ea196459a08"
+    },
+    "Fin5Through509": {
+      "declarations": 1,
+      "seconds": 0.705,
+      "source": "3fae4e0d7a7c3a148525cc4ee28446daca53d54598757ba16cc17c21e5c13a18"
+    },
+    "Fin5Through53": {
+      "declarations": 1,
+      "seconds": 0.291,
+      "source": "94b5c89ccc5906397e33ea09781c00b5406eac027b896e3dd3f250b523e619e7"
+    },
+    "Fin5Wide": {
+      "declarations": 0,
+      "seconds": 0.289,
+      "source": "8107777237374481411fc75b2f66dd44fbfc5db4892401591419eb7c4e533a3f"
+    },
+    "Fin5WideMath": {
+      "declarations": 0,
+      "seconds": 0.539,
+      "source": "8c7c94718f5fc8f32249be2b735604e5f59ab4b99154b8b5e33e1e617c44f0d5"
+    },
+    "Fin5Word": {
+      "declarations": 0,
+      "seconds": 0.243,
+      "source": "c82506a6c17c9c284f533aeabcf461a47f2dd8b56fb663bc593e4b52969828c8"
+    },
+    "Fin5Words": {
+      "declarations": 0,
+      "seconds": 0.37,
+      "source": "ce5a1820d1c0e227ecbbbb6c025a76cf2dc6b6148b85270ecca111c1545a85e4"
+    },
+    "General": {
+      "declarations": 2,
+      "seconds": 0.355,
+      "source": "cd7c7761b66b83248fb672f0f5335e78d8ec7196664062a776f24c6b7ebda9cf"
+    },
+    "Girar": {
+      "declarations": 0,
+      "seconds": 0.338,
+      "source": "b8babc4b22cf05bd6b6695103b3a2c92a3d7dac161c6158143598a34fd8d8e64"
+    },
+    "Grafo": {
+      "declarations": 0,
+      "seconds": 0.281,
+      "source": "72c34db18b892c3896a82acba2151496947e17a93f96d090ba9d37b0ec8a521e"
+    },
+    "Hoja": {
+      "declarations": 1,
+      "seconds": 0.335,
+      "source": "fe6e34d4f7eb48e085790e73225e9cc9e545875c8dc07487269f9684c1087f05"
+    },
+    "Local": {
+      "declarations": 2,
+      "seconds": 0.635,
+      "source": "c0a7168d9653be5b7e05d7c7f2e1209cb07ba4c0e3b3a61b0cd15ce232e57b88"
+    },
+    "Modulo": {
+      "declarations": 0,
+      "seconds": 0.366,
+      "source": "9c7b9ac5252e018f665da2a707ef842a70067099d67888a4c4b94639671a0e85"
+    },
+    "Momentos": {
+      "declarations": 0,
+      "seconds": 0.791,
+      "source": "0bc74dab23c9f0336d394cd02a036b65f26bf48d15c7c8a818b736c646815b84"
+    },
+    "Normalizar": {
+      "declarations": 0,
+      "seconds": 0.329,
+      "source": "ec1ab175184b1339751672d0a6e9399891f68b96761f7a35173d7de6d5e644aa"
+    },
+    "Omisiones": {
+      "declarations": 9,
+      "seconds": 0.3,
+      "source": "7ab64e992a46db5ca5cc9454f1b1601597c566d6dbc950c7a46f3c23126a955b"
+    },
+    "Opuestos": {
+      "declarations": 1,
+      "seconds": 0.306,
+      "source": "9355edecf306fb4ea0fde324f2fa419dbd94008aa8075dc5f6c08a53a131ab3f"
+    },
+    "Parejas": {
+      "declarations": 0,
+      "seconds": 0.3,
+      "source": "cc3fa549d6b9a7e5e92992b425640ac612f890d325a26eedcf28f677e76e9231"
+    },
+    "Pasos": {
+      "declarations": 0,
+      "seconds": 0.379,
+      "source": "ed4f91c176a9c3649f3019ca350ea68ae31a5edc446e1c3258f63a9fb2d7e21e"
+    },
+    "Pendulo": {
+      "declarations": 1,
+      "seconds": 0.302,
+      "source": "ba47f88faa2db1ff06067db55043a5c7c2c2ff17c701a3f032d82ec4ea6fea86"
+    },
+    "PentApply": {
+      "declarations": 2,
+      "seconds": 0.604,
+      "source": "7ed8e8e88d66eec4e5947bd4fa9c5ce219b3d9322b751decb70bfbcb9e022b1f"
+    },
+    "PentBlade": {
+      "declarations": 3,
+      "seconds": 0.719,
+      "source": "bdb01b60a635c22e6288f332b780be7745943c516b27cfc6998cc9b4d8833ebd"
+    },
+    "PentBladeIdentity": {
+      "declarations": 0,
+      "seconds": 0.612,
+      "source": "255dff2406e87440e8b02fbbd0976ae86176c9bf33d4eaf2a1ff5566d7e0fa49"
+    },
+    "PentBladeMod": {
+      "declarations": 0,
+      "seconds": 0.737,
+      "source": "b6c4233cb89172be2807c465ca749bf33a8eff0f6595de1c4519e21ed5f35700"
+    },
+    "PentBook": {
+      "declarations": 1,
+      "seconds": 0.251,
+      "source": "a3e0c15c82c2e2d760d66cc02954d307c6c528dcbf6035712f09e7e8c381b216"
+    },
+    "PentBook10": {
+      "declarations": 0,
+      "seconds": 54.19,
+      "source": "dfe7a133908db7d1dccaf958fc0b97b7b09fd5e9220660b738377f923aedcb1f"
+    },
+    "PentBook20": {
+      "declarations": 0,
+      "seconds": 68.195,
+      "source": "43fb28f3ac054e03d3812351f9ccdc123a966418a3646bd5edb3b80afe291d81"
+    },
+    "PentBook22": {
+      "declarations": 0,
+      "seconds": 35.107,
+      "source": "bcf57e2bb444c2110a2c682c4e42c76b727f306d57ebc9cbcbbfa8ad802471d7"
+    },
+    "PentBook30": {
+      "declarations": 0,
+      "seconds": 74.12,
+      "source": "d54affb130e667705547dc29e0b3b561214d195b2b16be198d5cae8a3e9b0269"
+    },
+    "PentBook33": {
+      "declarations": 0,
+      "seconds": 32.576,
+      "source": "8cc548a0b9497693836b3d2af27a49ebe26a935f2dadc278a6bd977dce12c0fc"
+    },
+    "PentBookCheck": {
+      "declarations": 0,
+      "seconds": 0.459,
+      "source": "8334943b4d59d4026d072f3f38a5d2010ef71c3cc640d09f8d92171684968a8f"
+    },
+    "PentBookData": {
+      "declarations": 0,
+      "seconds": 21.995,
+      "source": "b5720b21e6918e55960352ebdd1e557a349b49db9ed13b57456b417e01f9b0f6"
+    },
+    "PentBounds": {
+      "declarations": 1,
+      "seconds": 0.476,
+      "source": "7e98c9733071727a1ba7bbb202302aa04337a3289699affb70747414ddb973d5"
+    },
+    "PentBridge": {
+      "declarations": 1,
+      "seconds": 0.349,
+      "source": "043313d4910024f0bf48ba7e18882b43c3a21279b49ef1498980dd378a3d046a"
+    },
+    "PentCable": {
+      "declarations": 0,
+      "seconds": 0.356,
+      "source": "131c56f77b570009e279a3bdea261a5820801196b0d768abdc011e674bc62bfa"
+    },
+    "PentCode": {
+      "declarations": 1,
+      "seconds": 0.397,
+      "source": "cbe9d0544307dbec66f790fb06f34e87a329683d5d1d7290f3a46833dc9bf2f6"
+    },
+    "PentConditional": {
+      "declarations": 3,
+      "seconds": 6.673,
+      "source": "b570e8f209e46f02bb9092d61833150195eedec106ad01092808aa6ac9a21108"
+    },
+    "PentCut": {
+      "declarations": 1,
+      "seconds": 0.761,
+      "source": "9de4ffdfd364ad61e99832b918defd9151474732b3563c839d0a02cfef14328d"
+    },
+    "PentCuts": {
+      "declarations": 3,
+      "seconds": 0.293,
+      "source": "b065674aa9293931d912e40d7b3dd9bd689192081c3ea6f94952f71a8277d0cd"
+    },
+    "PentCuts10": {
+      "declarations": 0,
+      "seconds": 222.963,
+      "source": "f0f34c58cb520f6723e0bd3926814b52123ebec8c93ca7d24518a647d770296d"
+    },
+    "PentCuts20": {
+      "declarations": 0,
+      "seconds": 290.711,
+      "source": "960960e4619d44d56b33c15d797a250b2b081ff51270b9856e58ddcb949b0e68"
+    },
+    "PentCuts22": {
+      "declarations": 0,
+      "seconds": 125.499,
+      "source": "490b34d87014adec1b01df8d97cf8359a8f485dea5432bfd4da4ae29151394d1"
+    },
+    "PentCuts30": {
+      "declarations": 0,
+      "seconds": 291.991,
+      "source": "df136df58e0d1518d710cf78ba7c8380132e2d527675a47204348902c3302d2a"
+    },
+    "PentCuts33": {
+      "declarations": 0,
+      "seconds": 121.357,
+      "source": "efa04eff3c3b81027a1790b5644f47578b8fd7274e9fd7ab1e781f2e0acddbac"
+    },
+    "PentCutsMirror": {
+      "declarations": 0,
+      "seconds": 1.083,
+      "source": "31a12b420501f8aa76bf21cd3302a3c4908be85212bca8fc7f0ca2f0e0ee8ab7"
+    },
+    "PentCutsRows": {
+      "declarations": 0,
+      "seconds": 0.283,
+      "source": "af1af067c029a3b2cf442625d47a67cae0fd226260b6267c33ee3e2107191db8"
+    },
+    "PentCutsRule": {
+      "declarations": 0,
+      "seconds": 0.383,
+      "source": "2ebac4ace9f9cbbbb1073aa5d84b15554fafdf0a0d04335420c60ac519f0e8ee"
+    },
+    "PentCutsScreen": {
+      "declarations": 0,
+      "seconds": 1.504,
+      "source": "dca0ce6602e6d574bfc2c714f88dc91a088247c3f1a4cd38d18081236e69ab55"
+    },
+    "PentDerive": {
+      "declarations": 0,
+      "seconds": 0.399,
+      "source": "a430e50b83ba3a6e5f967f9e756b7d9edcba69fdba9b79d98a7bc86bcc769809"
+    },
+    "PentEngine": {
+      "declarations": 0,
+      "seconds": 0.725,
+      "source": "1f786fc811952d90dfdeb02ed5384020286f73cb4e47e06005e2dd5113db75ef"
+    },
+    "PentExterior": {
+      "declarations": 0,
+      "seconds": 0.216,
+      "source": "8373f1924b98a8d926096ccf98afc5a3acae092942aaaf5751c6e6daa2284a6a"
+    },
+    "PentFamily": {
+      "declarations": 0,
+      "seconds": 0.541,
+      "source": "085606e016ba2c170c27bdf1bb1a179a5ef5316ba60d8d961a5cca976591f5a0"
+    },
+    "PentFinish": {
+      "declarations": 3,
+      "seconds": 9.549,
+      "source": "8e101c4981415fdb6ce43934abe688356f323e12b2ebe07cd05b2758f708812d"
+    },
+    "PentFrame": {
+      "declarations": 1,
+      "seconds": 0.671,
+      "source": "c8da445d7cb217fdbadbd8d114b971b64f6046a209f5b6e1a3e2f967531b0eb6"
+    },
+    "PentFree": {
+      "declarations": 1,
+      "seconds": 0.562,
+      "source": "a99d7cc5c5d9762bd2510538cd01aabbb53bffa2f1c5416a8ab4f5acf600aab9"
+    },
+    "PentGate": {
+      "declarations": 1,
+      "seconds": 4.732,
+      "source": "4a718550ade169712adacdb3e91918c4a6f83d6f98f2bb8c1046f70f6a186119"
+    },
+    "PentGlobal": {
+      "declarations": 1,
+      "seconds": 0.454,
+      "source": "054b17f97708bee932a90df8d9f7d64d1396f2363af92fa576129e2bb4f59a83"
+    },
+    "PentGoal": {
+      "declarations": 0,
+      "seconds": 0.251,
+      "source": "110c0559f534981053c0b0c6b291a45937c935c848d664b56e1b0664379d7ada"
+    },
+    "PentGrow": {
+      "declarations": 0,
+      "seconds": 0.77,
+      "source": "5c9f1628c5ad9f295391f65c3c3ec7269d9c023198205c20aa8ac9bf9a8a0388"
+    },
+    "PentGuards": {
+      "declarations": 5,
+      "seconds": 8.222,
+      "source": "677bb56d3f27632a8ce4b02e516c10bc4f4fc9aa22a9132565eef1a0e14da9a9"
+    },
+    "PentHit": {
+      "declarations": 1,
+      "seconds": 0.426,
+      "source": "878224a8a631cf9ac1d0d39057da100dc293d4eb6603d68f8ca65a89c6655903"
+    },
+    "PentLabels": {
+      "declarations": 2,
+      "seconds": 0.473,
+      "source": "0ee43c1b5671f590e58d2f42e54d4a439d4efd10f1bd8c1de86ca0df0baf2ba9"
+    },
+    "PentLeast": {
+      "declarations": 2,
+      "seconds": 0.854,
+      "source": "6d2c8813d2376418fc33ffb4d664f840eea4844660873bfb1c20593d0361cceb"
+    },
+    "PentLift": {
+      "declarations": 1,
+      "seconds": 1.182,
+      "source": "f580fd90114613fe9c25ce493d1b98e9b059269b8b4c2cc5b9231a347cf2803b"
+    },
+    "PentMasks": {
+      "declarations": 2,
+      "seconds": 0.345,
+      "source": "c9d4a768bd01a9c409274d3b4cb81de1191aa3986841ca50556bc1a818ceb619"
+    },
+    "PentMerge": {
+      "declarations": 1,
+      "seconds": 0.352,
+      "source": "524b97cce2e63c4168878d86e4528ebe998200b66b1efe1d043a2bd65d1a2ce9"
+    },
+    "PentMeter": {
+      "declarations": 0,
+      "seconds": 0.358,
+      "source": "a154618956cb0290d39b7666d5d79d09f9766cb16ab31f2c5418363f6ff338c4"
+    },
+    "PentMiddle": {
+      "declarations": 2,
+      "seconds": 0.741,
+      "source": "ca0aa7ca4114d4c9b26f3aed0cf53a2dc96624b8eace5e2ecff8c28a41a29abd"
+    },
+    "PentMirror": {
+      "declarations": 1,
+      "seconds": 0.364,
+      "source": "620488a20dd6ff4b48e085a6168036185a5e2fb71ca434befaca52f4764bff3a"
+    },
+    "PentMirrorCode": {
+      "declarations": 1,
+      "seconds": 0.498,
+      "source": "2ed16fb3948be2e20e6121d73c42c9815da2333567358ed9f12fa834f31801d3"
+    },
+    "PentMotion": {
+      "declarations": 0,
+      "seconds": 0.474,
+      "source": "8955ec27d369e026a7c8e11491db1fd39bbb8d48e654637003f0eb3454d3eecc"
+    },
+    "PentNormal": {
+      "declarations": 2,
+      "seconds": 0.766,
+      "source": "2f2536d7b1c9829ee76e335a2be9c6a7eebb91ba15d924a15225b5b93a628f5f"
+    },
+    "PentNormalCheck": {
+      "declarations": 0,
+      "seconds": 0.27,
+      "source": "fc6bde4bdf8eec31ba3f10b297b9d9b84922e591f5ba67bc9d2b2fd1efc6c72a"
+    },
+    "PentNormalData": {
+      "declarations": 0,
+      "seconds": 13.29,
+      "source": "dee4213f3d2b25c8d2c164acf2c68f210e6a543d3c8077ceae4555dfb103b113"
+    },
+    "PentNormalSound": {
+      "declarations": 0,
+      "seconds": 3.458,
+      "source": "2ee927658e8548da447cdd00da83d179a9795239661890724b98737de57b0121"
+    },
+    "PentOffers": {
+      "declarations": 1,
+      "seconds": 0.344,
+      "source": "b4efd1444ec072bef63151c5000e876c4bbfceca4878644d084b9e46b2496f73"
+    },
+    "PentPairs": {
+      "declarations": 1,
+      "seconds": 0.639,
+      "source": "644172fa8d118b5744f91e8e00a2a4ae65315aa9aba138f754f939a892bf5976"
+    },
+    "PentPlane": {
+      "declarations": 1,
+      "seconds": 0.725,
+      "source": "de24c095c70f97cbfe90a6bda3d3af133ea4d0c2ee598e3066dbf0abb1499d43"
+    },
+    "PentProbe": {
+      "declarations": 1,
+      "seconds": 0.879,
+      "source": "2d940ff72ead86a106fc6a948ed4ccd250c17d77459125f73b355abfa866fca9"
+    },
+    "PentRaw": {
+      "declarations": 4,
+      "seconds": 0.342,
+      "source": "96ffa34b0fcd77f2150296ea454b9169e5fdfa93b7b3d7936caa96c3796d323d"
+    },
+    "PentRawAlgebra": {
+      "declarations": 0,
+      "seconds": 0.44,
+      "source": "f1e3f103eba5b3e10722c7ed8c3e6be99396eec6f01d55660c8c230a707cd99b"
+    },
+    "PentRawBounds": {
+      "declarations": 0,
+      "seconds": 0.569,
+      "source": "e70b4f3d48ea217fbcc2007fac71f16b90d499c34ba0577a1e75fedc51d093bf"
+    },
+    "PentRawDefs": {
+      "declarations": 0,
+      "seconds": 0.269,
+      "source": "dde37fa721031a4c9a8d2ae3cdf3bbf52bf7aa4e45e9b599b5b31519a77e8998"
+    },
+    "PentRawGate": {
+      "declarations": 1,
+      "seconds": 0.803,
+      "source": "7ecedae54cb451798e6fe2846dc04f7f979cce4fca9cf2c5decda3a09d492093"
+    },
+    "PentRawSpecial": {
+      "declarations": 0,
+      "seconds": 1.774,
+      "source": "c63a46b02be0d9c14f3ea10a08af57ecf7055d63bbb49afb33b736af6a5bf000"
+    },
+    "PentRay": {
+      "declarations": 0,
+      "seconds": 0.709,
+      "source": "14e69fb55082319a534360e37a18a6e08bbca5657ddd24acf6e4ba469114a1d6"
+    },
+    "PentReflect": {
+      "declarations": 1,
+      "seconds": 0.419,
+      "source": "1904af2e7c57c7938b2eb860f114339c8604239616be200c4ac26bdaa0ad30bf"
+    },
+    "PentReject": {
+      "declarations": 1,
+      "seconds": 0.811,
+      "source": "3d7c6ad57a666b981133a20bd724d133acd126777a0df4e0bf5cf31d61676a52"
+    },
+    "PentResist": {
+      "declarations": 0,
+      "seconds": 0.943,
+      "source": "77026a559b648a78b211061b8948c360bb89504d56dcd7db0ef38a3b4d3770b1"
+    },
+    "PentRows": {
+      "declarations": 1,
+      "seconds": 0.255,
+      "source": "036e8f601d898bf724f9f2828b02bd124013a123029d14003554a0ced54a1409"
+    },
+    "PentRule": {
+      "declarations": 0,
+      "seconds": 0.359,
+      "source": "62ddadda4294ac0693d8012e0b399d4f6b35751b7e399708ac3bdfa8b68e533b"
+    },
+    "PentRules": {
+      "declarations": 1,
+      "seconds": 0.772,
+      "source": "3b21751e127898543e7515fe0ff0a6ae6474b87c70987c981060adb0641b796e"
+    },
+    "PentScale": {
+      "declarations": 1,
+      "seconds": 0.651,
+      "source": "b850f8472befecc7f78895f085793232b14c63781f946753ba6a6705b68dd20c"
+    },
+    "PentScaleShape": {
+      "declarations": 3,
+      "seconds": 1.099,
+      "source": "ef6dff13466e0f0170ce58022a307e9cafef21095f334f7982a2e56d3b4609a0"
+    },
+    "PentSeed": {
+      "declarations": 0,
+      "seconds": 0.384,
+      "source": "ee31ab1433acc5d754ec0fe13efe6f0bf4963ba92720d65fbe32873df8abe411"
+    },
+    "PentSeedBits": {
+      "declarations": 0,
+      "seconds": 0.373,
+      "source": "146e70d0d22506ba8ec68bba885565b9e223872319b6093d36ec7e3341555f62"
+    },
+    "PentSelect": {
+      "declarations": 1,
+      "seconds": 0.598,
+      "source": "7e385ac9f8d5d6944eb4925f2b46ae8bda859d56caa0e6ced2c31084e3a2131b"
+    },
+    "PentSieve": {
+      "declarations": 0,
+      "seconds": 0.157,
+      "source": "78193d398e2feb7a117bcc38b5d45da3261f825987e87cd5487770d9cc052882"
+    },
+    "PentSieveOK": {
+      "declarations": 1,
+      "seconds": 0.29,
+      "source": "3adfad201a9bbff893739cd671329d2aa6ab3d4712115ec070e03a58f48bee46"
+    },
+    "PentTable": {
+      "declarations": 0,
+      "seconds": 0.238,
+      "source": "e327d8ae5033ebf22239886923b6629e53b7f4644f71467e70a9f70065472ef2"
+    },
+    "PentTarget": {
+      "declarations": 0,
+      "seconds": 4.338,
+      "source": "c7902684dafcaad8839e0a8c5ccc35227002754ef923caece228a95e34956caf"
+    },
+    "PentTile": {
+      "declarations": 2,
+      "seconds": 0.493,
+      "source": "e50c6cd1787b4cf55728f6ca800f59f2d26d47e45e051b9d53878a2825e8bdb3"
+    },
+    "PentTrial": {
+      "declarations": 1,
+      "seconds": 1.555,
+      "source": "62afcaa669a76a7338eb7beefb284e5a90a4fc7ec8ef3d9a54d113fcb6ab5004"
+    },
+    "PentTuple": {
+      "declarations": 0,
+      "seconds": 0.221,
+      "source": "8c3c3064250a245e2c5e501a795f6eb117a64a2cce1a66bbdef79ec78398eba6"
+    },
+    "PentVec": {
+      "declarations": 0,
+      "seconds": 0.216,
+      "source": "99bec5422fabcd2eafaf7e035495192bbc2fef0d56eb1eaf497ad94f50999b01"
+    },
+    "PentWords": {
+      "declarations": 3,
+      "seconds": 0.291,
+      "source": "93fdd54488385415fb1b30ec8e1aa43a9b9b8fb9494cba981d9df714dbc01c89"
+    },
+    "Permutacion": {
+      "declarations": 2,
+      "seconds": 0.32,
+      "source": "e37544aae396aa96ef12e23bda1968ebaed80f62344a0a7d31651bf6c973b97c"
+    },
+    "Pliegues": {
+      "declarations": 0,
+      "seconds": 0.468,
+      "source": "fc2dc6fbdfc70a1061dd5eb874769f8f52aaa49d16adc29d55b477c26d89e99e"
+    },
+    "Polinomio": {
+      "declarations": 0,
+      "seconds": 0.241,
+      "source": "c5424bc8a9dc89768be37d20c65e601805956147a956074172c7f294a39cb631"
+    },
+    "Predecesor": {
+      "declarations": 0,
+      "seconds": 0.412,
+      "source": "31757542c7bd5678f4a1a4dbf87caa8c85988f54498f70d796d117dcbdb50124"
+    },
+    "Prefijos": {
+      "declarations": 1,
+      "seconds": 0.299,
+      "source": "776ff9dd0a364c6ef2f7c9e26220f1099ec65636e2662075e401da4e085b3bf0"
+    },
+    "Radios": {
+      "declarations": 1,
+      "seconds": 0.302,
+      "source": "10180bdf6084e5f0d0d249e3a757da72c6ee0c8aff13d226c5117d1f927392b5"
+    },
+    "Recorrido": {
+      "declarations": 0,
+      "seconds": 0.349,
+      "source": "58ba5acefb37959072e7319b151724de7ac6bb706b96696d73e679459178b35f"
+    },
+    "Recuento": {
+      "declarations": 1,
+      "seconds": 0.359,
+      "source": "d6099b0f48313d48665b7e163ce7d71ced79389b717d5d7194bf824209438595"
+    },
+    "Recurrencia": {
+      "declarations": 1,
+      "seconds": 0.341,
+      "source": "0519d69a194c287340504d4e693a8491ef2d37078f256fd82336e6c703d2b68f"
+    },
+    "Representantes": {
+      "declarations": 0,
+      "seconds": 0.4,
+      "source": "6e8f328efd916f9ad9d75efc0d660d28e6616a021fffe121f1e421f2c7a27b7a"
+    },
+    "Resto": {
+      "declarations": 1,
+      "seconds": 0.34,
+      "source": "bf234401b5ed9d93b3a1180c47a8bcabe506c023f46b97142decdd6728cdc331"
+    },
+    "Semilla": {
+      "declarations": 1,
+      "seconds": 0.472,
+      "source": "63e66c359b0851ecf0c7f45ccd74056e481356991ca5c518ff7ce8a4846ccc84"
+    },
+    "Signos": {
+      "declarations": 0,
+      "seconds": 0.329,
+      "source": "7d968320d3334015d62d3001210cba51456a27c52c4f162e7deadfdfd6cfb9ee"
+    },
+    "Simetria": {
+      "declarations": 1,
+      "seconds": 0.351,
+      "source": "85323e68cd54210c852945f335dee71339a3e240a5f36296db1ab88bea10c752"
+    },
+    "Sueltas": {
+      "declarations": 1,
+      "seconds": 0.578,
+      "source": "5ecec6a9879b4c8e441b8fd20609c386cbc4ed69c039eea82c2b8d7aeb370495"
+    },
+    "SumaCero": {
+      "declarations": 1,
+      "seconds": 0.362,
+      "source": "47aeee0e59b978a065b8a23265d99496c80e573562cf5e4442f0002d297903aa"
+    },
+    "Sustituir": {
+      "declarations": 0,
+      "seconds": 0.331,
+      "source": "c105c06def7481a63d925d30ead9580a034e6833d1461aace2c5350051f573a3"
+    },
+    "Tablero": {
+      "declarations": 0,
+      "seconds": 0.626,
+      "source": "42a9a98a18cefe58017b1ea1a3924b640eb2fca1161bc08e35ef8c611da5ee7b"
+    },
+    "Ternas": {
+      "declarations": 1,
+      "seconds": 0.395,
+      "source": "3252a2089877aea9670ac6127fbc38baeb4fc95095a1348366aa24968b3f4126"
+    },
+    "Transicion": {
+      "declarations": 0,
+      "seconds": 0.554,
+      "source": "03da7602608357fdfe07c2371f45a6eb21279baa8b30ae51d49e5ffce47d159f"
+    },
+    "Traslado": {
+      "declarations": 1,
+      "seconds": 0.87,
+      "source": "be64cb6e4924bb545086c5c7fda155865a8591efeb4881c5063cee4d647258fd"
+    },
+    "Unidad": {
+      "declarations": 0,
+      "seconds": 0.332,
+      "source": "01732739d7ea24c56ea5a35be8dc5a929725236533f0068072b12e365ebaf404"
+    },
+    "Uniforme": {
+      "declarations": 2,
+      "seconds": 0.433,
+      "source": "706e521d46ae2b6950c1e3b69936fb5bed661a81de3cb47d58b6f8b0dd5d2414"
+    },
+    "Union": {
+      "declarations": 0,
+      "seconds": 0.399,
+      "source": "a61deaa6d255b3b3fa86f2357de4774047e4da815baebfb35e0d35c484fb96ba"
+    }
+  },
+  "reused": [
+    "PentTuple",
+    "PentMeter",
+    "PentExterior",
+    "PentSieve",
+    "PentEngine",
+    "PentFamily",
+    "Corte",
+    "Transicion",
+    "Local",
+    "Bosque",
+    "Tablero",
+    "Grafo",
+    "Completar",
+    "Bloque",
+    "Recorrido",
+    "Permutacion",
+    "Momentos",
+    "Pliegues",
+    "Semilla",
+    "Asignacion",
+    "Radios",
+    "Enlaces",
+    "Signos",
+    "Hoja",
+    "Cortas",
+    "Pasos",
+    "Union",
+    "Modulo",
+    "Elevacion",
+    "Escala",
+    "Representantes",
+    "Cajas",
+    "SumaCero",
+    "Girar",
+    "Predecesor",
+    "General",
+    "Espejo",
+    "Simetria",
+    "Prefijos",
+    "Centrado",
+    "Opuestos",
+    "Adyacencia",
+    "Contraer",
+    "Unidad",
+    "Cuarteto",
+    "Normalizar",
+    "Ternas",
+    "Emparejar",
+    "Cuatro",
+    "Densos",
+    "Pendulo",
+    "Desplazados",
+    "Sueltas",
+    "Parejas",
+    "Resto",
+    "Sustituir",
+    "CuatroLibres",
+    "Fin5Word",
+    "Fin5Rows",
+    "Fin5Packed",
+    "Fin5Orbit",
+    "Fin5Bands",
+    "Fin5Checks",
+    "PentMerge",
+    "PentMirror",
+    "PentLabels",
+    "PentCable",
+    "PentFree",
+    "PentBridge",
+    "PentTile",
+    "PentApply",
+    "PentGoal",
+    "PentMasks",
+    "PentReflect",
+    "PentTable",
+    "PentFrame",
+    "PentGrow",
+    "PentHit",
+    "PentPairs",
+    "PentCut",
+    "PentCode",
+    "PentOffers",
+    "PentRules",
+    "PentMirrorCode",
+    "PentGlobal",
+    "PentLift",
+    "PentTarget",
+    "PentBounds",
+    "PentSeedBits",
+    "PentSeed",
+    "PentDerive",
+    "PentRule",
+    "PentBookCheck",
+    "PentBookData",
+    "PentBook10",
+    "PentBook20",
+    "PentBook30",
+    "PentBook22",
+    "PentBook33",
+    "PentBook",
+    "PentFinish",
+    "Fin5Gate",
+    "PentSelect",
+    "PentGate",
+    "PentCutsScreen",
+    "PentCutsMirror",
+    "PentCutsRule",
+    "PentCutsRows",
+    "PentCuts10",
+    "PentCuts20",
+    "PentCuts30",
+    "PentCuts22",
+    "PentCuts33",
+    "PentCuts",
+    "PentRows",
+    "PentVec",
+    "Enunciado",
+    "Bola",
+    "Diferencias",
+    "Recuento",
+    "Cuadrante",
+    "Desplazar",
+    "Recurrencia",
+    "Cota",
+    "Uniforme",
+    "Traslado",
+    "PentRay",
+    "PentResist",
+    "PentMotion",
+    "PentTrial",
+    "PentProbe",
+    "PentBladeIdentity",
+    "PentBladeMod",
+    "PentBlade",
+    "PentSieveOK",
+    "PentReject",
+    "PentPlane",
+    "PentRawDefs",
+    "PentScale",
+    "PentScaleShape",
+    "PentRawAlgebra",
+    "PentRawBounds",
+    "PentRawGate",
+    "PentRawSpecial",
+    "PentRaw",
+    "PentNormalCheck",
+    "PentNormalData",
+    "PentNormalSound",
+    "PentNormal",
+    "PentLeast",
+    "PentWords",
+    "Polinomio",
+    "Areas",
+    "Omisiones",
+    "Erdos",
+    "PentMiddle",
+    "Fin5P11",
+    "Fin5P13",
+    "Fin5P17",
+    "Fin5P19",
+    "Fin5P23",
+    "Fin5P29",
+    "Fin5P31",
+    "Fin5Small",
+    "Fin5P37",
+    "Fin5P41",
+    "Fin5P43",
+    "Fin5P47",
+    "Fin5P53",
+    "Fin5Through53",
+    "Fin5Grid",
+    "Fin5P59",
+    "Fin5P61",
+    "Fin5P67",
+    "Fin5P71",
+    "Fin5P73",
+    "Fin5P79",
+    "Fin5P83",
+    "Fin5P89",
+    "Fin5P97",
+    "Fin5P101",
+    "Fin5P103",
+    "Fin5P107",
+    "Fin5P109",
+    "Fin5P113",
+    "Fin5P127",
+    "Fin5Through127",
+    "Fin5Wide",
+    "Fin5Digits",
+    "Fin5Lanes",
+    "Fin5WideMath",
+    "Fin5Score",
+    "Fin5Strict",
+    "Fin5GateSound",
+    "Fin5Words",
+    "Fin5Sound",
+    "Fin5Residual",
+    "Fin5Segment",
+    "Fin5Book",
+    "Fin5Data251",
+    "Fin5Bank.Fin5B131_00",
+    "Fin5Bank.Fin5B131_01",
+    "Fin5Bank.Fin5B131_02",
+    "Fin5Bank.Fin5T131",
+    "Fin5Bank.Fin5B137_00",
+    "Fin5Bank.Fin5B137_01",
+    "Fin5Bank.Fin5B137_02",
+    "Fin5Bank.Fin5T137",
+    "Fin5Bank.Fin5B139_00",
+    "Fin5Bank.Fin5B139_01",
+    "Fin5Bank.Fin5B139_02",
+    "Fin5Bank.Fin5T139",
+    "Fin5Bank.Fin5B149_00",
+    "Fin5Bank.Fin5B149_01",
+    "Fin5Bank.Fin5T149",
+    "Fin5Bank.Fin5B151_00",
+    "Fin5Bank.Fin5B151_01",
+    "Fin5Bank.Fin5T151",
+    "Fin5Bank.Fin5B157_00",
+    "Fin5Bank.Fin5B157_01",
+    "Fin5Bank.Fin5T157",
+    "Fin5Bank.Fin5B163_00",
+    "Fin5Bank.Fin5B163_01",
+    "Fin5Bank.Fin5T163",
+    "Fin5Bank.Fin5B167_00",
+    "Fin5Bank.Fin5B167_01",
+    "Fin5Bank.Fin5T167",
+    "Fin5Bank.Fin5B173_00",
+    "Fin5Bank.Fin5T173",
+    "Fin5Bank.Fin5B179_00",
+    "Fin5Bank.Fin5T179",
+    "Fin5Bank.Fin5B181_00",
+    "Fin5Bank.Fin5T181",
+    "Fin5Bank.Fin5B191_00",
+    "Fin5Bank.Fin5T191",
+    "Fin5Bank.Fin5B193_00",
+    "Fin5Bank.Fin5T193",
+    "Fin5Bank.Fin5B197_00",
+    "Fin5Bank.Fin5T197",
+    "Fin5Bank.Fin5B199_00",
+    "Fin5Bank.Fin5T199",
+    "Fin5Bank.Fin5T211",
+    "Fin5Bank.Fin5T223",
+    "Fin5Bank.Fin5T227",
+    "Fin5Bank.Fin5T229",
+    "Fin5Bank.Fin5T233",
+    "Fin5Bank.Fin5T239",
+    "Fin5Bank.Fin5T241",
+    "Fin5Bank.Fin5T257",
+    "Fin5Bank.Fin5T263",
+    "Fin5Bank.Fin5T269",
+    "Fin5Bank.Fin5T271",
+    "Fin5Bank.Fin5T277",
+    "Fin5Bank.Fin5T281",
+    "Fin5Bank.Fin5T283",
+    "Fin5Bank.Fin5B293_00",
+    "Fin5Bank.Fin5T293",
+    "Fin5Bank.Fin5B307_00",
+    "Fin5Bank.Fin5T307",
+    "Fin5Bank.Fin5B311_00",
+    "Fin5Bank.Fin5T311",
+    "Fin5Bank.Fin5B313_00",
+    "Fin5Bank.Fin5T313",
+    "Fin5Bank.Fin5B317_00",
+    "Fin5Bank.Fin5T317",
+    "Fin5Bank.Fin5B331_00",
+    "Fin5Bank.Fin5T331",
+    "Fin5Bank.Fin5B337_00",
+    "Fin5Bank.Fin5T337",
+    "Fin5Bank.Fin5B347_00",
+    "Fin5Bank.Fin5T347",
+    "Fin5Bank.Fin5B349_00",
+    "Fin5Bank.Fin5T349",
+    "Fin5Bank.Fin5B353_00",
+    "Fin5Bank.Fin5T353",
+    "Fin5Bank.Fin5B359_00",
+    "Fin5Bank.Fin5T359",
+    "Fin5Bank.Fin5B367_00",
+    "Fin5Bank.Fin5B367_01",
+    "Fin5Bank.Fin5T367",
+    "Fin5Bank.Fin5B373_00",
+    "Fin5Bank.Fin5B373_01",
+    "Fin5Bank.Fin5T373",
+    "Fin5Bank.Fin5B379_00",
+    "Fin5Bank.Fin5B379_01",
+    "Fin5Bank.Fin5T379",
+    "Fin5Bank.Fin5B383_00",
+    "Fin5Bank.Fin5B383_01",
+    "Fin5Bank.Fin5T383",
+    "Fin5Bank.Fin5B389_00",
+    "Fin5Bank.Fin5B389_01",
+    "Fin5Bank.Fin5T389",
+    "Fin5Bank.Fin5B397_00",
+    "Fin5Bank.Fin5B397_01",
+    "Fin5Bank.Fin5T397",
+    "Fin5Bank.Fin5B401_00",
+    "Fin5Bank.Fin5B401_01",
+    "Fin5Bank.Fin5T401",
+    "Fin5Bank.Fin5B409_00",
+    "Fin5Bank.Fin5B409_01",
+    "Fin5Bank.Fin5T409",
+    "Fin5Bank.Fin5B419_00",
+    "Fin5Bank.Fin5B419_01",
+    "Fin5Bank.Fin5B419_02",
+    "Fin5Bank.Fin5T419",
+    "Fin5Bank.Fin5B421_00",
+    "Fin5Bank.Fin5B421_01",
+    "Fin5Bank.Fin5B421_02",
+    "Fin5Bank.Fin5T421",
+    "Fin5Bank.Fin5B431_00",
+    "Fin5Bank.Fin5B431_01",
+    "Fin5Bank.Fin5B431_02",
+    "Fin5Bank.Fin5T431",
+    "Fin5Bank.Fin5B433_00",
+    "Fin5Bank.Fin5B433_01",
+    "Fin5Bank.Fin5B433_02",
+    "Fin5Bank.Fin5T433",
+    "Fin5Bank.Fin5B439_00",
+    "Fin5Bank.Fin5B439_01",
+    "Fin5Bank.Fin5B439_02",
+    "Fin5Bank.Fin5T439",
+    "Fin5Bank.Fin5B443_00",
+    "Fin5Bank.Fin5B443_01",
+    "Fin5Bank.Fin5B443_02",
+    "Fin5Bank.Fin5T443",
+    "Fin5Bank.Fin5B449_00",
+    "Fin5Bank.Fin5B449_01",
+    "Fin5Bank.Fin5B449_02",
+    "Fin5Bank.Fin5T449",
+    "Fin5Bank.Fin5B457_00",
+    "Fin5Bank.Fin5B457_01",
+    "Fin5Bank.Fin5B457_02",
+    "Fin5Bank.Fin5T457",
+    "Fin5Bank.Fin5B461_00",
+    "Fin5Bank.Fin5B461_01",
+    "Fin5Bank.Fin5B461_02",
+    "Fin5Bank.Fin5B461_03",
+    "Fin5Bank.Fin5T461",
+    "Fin5Bank.Fin5B463_00",
+    "Fin5Bank.Fin5B463_01",
+    "Fin5Bank.Fin5B463_02",
+    "Fin5Bank.Fin5B463_03",
+    "Fin5Bank.Fin5T463",
+    "Fin5Bank.Fin5B467_00",
+    "Fin5Bank.Fin5B467_01",
+    "Fin5Bank.Fin5B467_02",
+    "Fin5Bank.Fin5B467_03",
+    "Fin5Bank.Fin5T467",
+    "Fin5Bank.Fin5B479_00",
+    "Fin5Bank.Fin5B479_01",
+    "Fin5Bank.Fin5B479_02",
+    "Fin5Bank.Fin5B479_03",
+    "Fin5Bank.Fin5T479",
+    "Fin5Bank.Fin5B487_00",
+    "Fin5Bank.Fin5B487_01",
+    "Fin5Bank.Fin5B487_02",
+    "Fin5Bank.Fin5B487_03",
+    "Fin5Bank.Fin5T487",
+    "Fin5Bank.Fin5B491_00",
+    "Fin5Bank.Fin5B491_01",
+    "Fin5Bank.Fin5B491_02",
+    "Fin5Bank.Fin5B491_03",
+    "Fin5Bank.Fin5T491",
+    "Fin5Bank.Fin5B499_00",
+    "Fin5Bank.Fin5B499_01",
+    "Fin5Bank.Fin5B499_02",
+    "Fin5Bank.Fin5B499_03",
+    "Fin5Bank.Fin5B499_04",
+    "Fin5Bank.Fin5T499",
+    "Fin5Bank.Fin5B503_00",
+    "Fin5Bank.Fin5B503_01",
+    "Fin5Bank.Fin5B503_02",
+    "Fin5Bank.Fin5B503_03",
+    "Fin5Bank.Fin5B503_04",
+    "Fin5Bank.Fin5T503",
+    "Fin5Bank.Fin5B509_00",
+    "Fin5Bank.Fin5B509_01",
+    "Fin5Bank.Fin5B509_02",
+    "Fin5Bank.Fin5B509_03",
+    "Fin5Bank.Fin5B509_04",
+    "Fin5Bank.Fin5T509",
+    "Fin5Tables509",
+    "Fin5Count",
+    "Fin5Elementary",
+    "Fin5Align",
+    "Fin5Bridge",
+    "Fin5Images",
+    "Fin5Coverage",
+    "Fin5TableSound",
+    "Fin5Through509"
+  ],
+  "reused_count": 390,
+  "source_modules": 392
+}

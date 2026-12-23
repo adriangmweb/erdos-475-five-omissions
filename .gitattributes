@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+*.lean text eol=lf
+*.lean.txt -text
+*.json text eol=lf

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: software
+title: "Five omitted residues in prime cyclic groups"
+message: >-
+  Please cite this repository and the commit you used. The software is
+  licensed under Apache-2.0. The original exposition and illustrations
+  are licensed separately under CC-BY-4.0.
+authors:
+  - given-names: "Adrián"
+    family-names: "González Mesa"
+    website: "https://github.com/adriangmweb"
+repository-code: "https://github.com/adriangmweb/erdos-475-five-omissions"
+license: Apache-2.0
+abstract: >-
+  A Lean formalization of the five-omission case of Graham’s rearrangement
+  conjecture (Erdős problem 475). For each prime p at least 7, deleting
+  any five nonzero residues leaves a set admitting an ordering with
+  distinct nonempty partial sums. The proof covers five unpaired omissions
+  and uses a single compiled finite check. Adrián González Mesa directed the project.
+  OpenAI Codex and its agents developed the argument and formalization.
+keywords:
+  - additive combinatorics
+  - Graham's rearrangement conjecture
+  - Erdős problem 475
+  - Lean 4
+  - formal verification

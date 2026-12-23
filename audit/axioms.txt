@@ -1,0 +1,20 @@
+'Erdos475.five_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos475.five_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graham.Pent.Meter.sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Graham.Pent.Meter.sweep._native.native_decide.ax_1_1]
+'Erdos475.five_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Graham.Pent.Meter.sweep._native.native_decide.ax_1_1]
+'Erdos475.omit_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Graham.Pent.Meter.sweep._native.native_decide.ax_1_1]
+
+axiom Graham.Pent.Meter.sweep._native.native_decide.ax_1_1 : decide
+    (Graham.Pent.Meter.batch Graham.Pent.Meter.finalCases Graham.Pent.Meter.family Graham.Pent.Meter.types 3694084 0
+        176 =
+      true) =
+  true
