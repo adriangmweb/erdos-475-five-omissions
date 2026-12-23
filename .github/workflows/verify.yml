@@ -1,0 +1,100 @@
+name: Verify Erdős 475
+run-name: Rebuild all 394 Lean modules at e16bd9b and report axioms
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    defaults:
+      run:
+        shell: bash
+    env:
+      PROOF: research/475/omisiones/lean5
+      SUBMISSION: e16bd9b269c2cb23893e45196029289d88a2cd38
+      MATHLIB_REV: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+    steps:
+      - name: Check out the exact submission bw8ege
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ env.SUBMISSION }}
+          persist-credentials: false
+
+      - name: Verify the submission and test the audit tooling
+        run: |
+          test "$(git rev-parse HEAD)" = "$SUBMISSION"
+          echo "Proof revision: $SUBMISSION"
+          sha256sum --strict --quiet -c SHA256SUMS
+          python3 -B "$PROOF/test_audit.py"
+
+      - name: Install the pinned Lean and leanc binaries
+        run: |
+          test "$(cat lean-toolchain)" = 'leanprover/lean4:v4.37.1'
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o lean.tar.zst \
+            https://github.com/leanprover/lean4/releases/download/v4.37.1/lean-4.37.1-linux.tar.zst
+          echo 'dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1  lean.tar.zst' | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          bin="$RUNNER_TEMP/lean-4.37.1-linux/bin"
+          "$bin/lean" --version
+          test -x "$bin/leanc"
+          echo "$bin" >> "$GITHUB_PATH"
+          echo "LEAN=$bin/lean" >> "$GITHUB_ENV"
+          echo "MATHLIB=$RUNNER_TEMP/mathlib4" >> "$GITHUB_ENV"
+
+      - name: Fetch only the required Mathlib dependencies
+        run: |
+          git init -q "$MATHLIB"
+          cd "$MATHLIB"
+          git remote add origin https://github.com/leanprover-community/mathlib4.git
+          git fetch --depth=1 origin "$MATHLIB_REV"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$MATHLIB_REV"
+          cmp lean-toolchain "$GITHUB_WORKSPACE/lean-toolchain"
+          lake exe cache get \
+            Mathlib.Algebra.BigOperators.Group.Finset.Basic \
+            Mathlib.Algebra.BigOperators.Group.Finset.Sigma \
+            Mathlib.Algebra.BigOperators.Group.List.Basic \
+            Mathlib.Data.Finset.Card Mathlib.Data.Finset.Powerset Mathlib.Data.Finset.Prod \
+            Mathlib.Data.Fintype.Powerset Mathlib.Data.ZMod.Basic Mathlib.Order.Interval.Finset.Nat
+
+      - name: Rebuild from source including the compiled finite check
+        run: |
+          test ! -e .cache/lean5-review
+          python3 -B "$PROOF/verify.py"
+
+      - name: Print and compare the new statement and axiom report
+        run: |
+          build=.cache/lean5-review
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          result = json.loads(Path('.cache/lean5-review/full.json').read_text())
+          for key, expected in [('mode','full'), ('source_modules',394), ('reused_count',0), ('declarations',353)]:
+              if result[key] != expected:
+                  raise SystemExit(f"{key}: expected {expected}, got {result[key]}")
+          print(result['lean'], result['mathlib'])
+          print('External evaluation:', result['external_evaluation'])
+          PY
+          { cat "$build/ExternalInterface.log"; echo; cat "$build/NativeBoundary.log"; } > "$build/axioms.txt"
+          cat "$build/ExternalInterface.lean" "$build/axioms.txt"
+          diff -u audit/statement.lean.txt "$build/ExternalInterface.lean"
+          diff -u audit/axioms.txt "$build/axioms.txt"
+          {
+            echo "## Erdős 475 · Five omissions"
+            echo "Proof revision: $SUBMISSION"
+            echo
+            echo "394 modules rebuilt from source, 0 reused, 353 declarations audited."
+            echo "The intermediate primes still require one compiled native_decide evaluation."
+            echo
+            echo '### Fresh Lean axiom report'
+            echo '~~~~text'
+            cat "$build/axioms.txt"
+            echo '~~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
